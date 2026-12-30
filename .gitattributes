@@ -1,0 +1,50 @@
+# Text files are stored with LF line endings.
+* text=auto
+
+# Documents, data and scripts also keep LF in working copies, so their
+# checksums are the same on every platform.
+*.md            text eol=lf
+*.tsv           text eol=lf
+*.txt           text eol=lf
+*.py            text eol=lf
+*.cpp           text eol=lf
+*.json          text eol=lf
+*.in            text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+.gitignore      text eol=lf
+.gitattributes  text eol=lf
+
+# Windows batch files need CRLF.
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+
+# Patches must stay exactly as written, so Git never converts their line
+# endings.
+*.patch         -text
+*.diff          -text
+
+# Files of these types are never converted or compared as text.
+*.exe           binary
+*.dll           binary
+*.pdb           binary
+*.pak           binary
+*.zip           binary
+*.7z            binary
+*.png           binary
+*.jpg           binary
+*.ico           binary
+
+# These folders keep their exact bytes, whatever the file type.  The tools
+# compare digests, and MANIFEST.tsv records them.
+/original/**               -text !eol
+/toolchain/**              -text !eol
+/sources/**                -text !eol
+/data/**                   -text !eol
+/docs/address-tables/**    -text !eol
+# The source trees of ML1, ML3, ML4, ML7 and ML9, and the one of a trial copy
+**/src/**                  -text !eol
+/ML[13479]/product/**      -text !eol
+/ML[13479]/toolchain/**    -text !eol
+/ML[13479]/python/**       -text !eol
+/ML9/original/**           -text !eol

@@ -1,0 +1,15 @@
+diff --git a/SexyAppFramework/WidgetBuildBase.cpp b/SexyAppFramework/WidgetBuildBase.cpp
+index 0ef260e948d59704f25f9aa09b1a894af814e605..1ba4703c42c65b561edfa7b2c076d9df7d790ec9 100644
+--- a/SexyAppFramework/WidgetBuildBase.cpp
++++ b/SexyAppFramework/WidgetBuildBase.cpp
+@@ -1,3 +1,4 @@
++#include "WidgetContainer.cpp" // the last line in the upstream: in 1051, 536F00 WidgetContainer::WidgetContainer is the first function of WidgetBuildBase that is not inline
+ #include "WidgetManager.cpp"
+ #include "Widget.cpp"
+ #include "TextWidget.cpp"
+@@ -13,4 +14,4 @@
+ #include "Dialog.cpp"
+ #include "DialogButton.cpp"
+ #include "FlashWidget.cpp"
+-#include "WidgetContainer.cpp"
++// (WidgetContainer.cpp stands in line 1, the order of 1051)

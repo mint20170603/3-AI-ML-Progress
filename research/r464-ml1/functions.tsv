@@ -1,0 +1,43 @@
+object	function	result	original	cause	difference
+Lawn_Board.obj	Board::Update	different	415D40	trace	One local object less, so no frame for exceptions. All other instructions are equal
+Lawn_Board.obj	Board::DrawGameObjects	different	416880	trace	Four calls of an empty function pass no text
+Lawn_Board.obj	Board::Draw	different	41ACF0	trace	One local object less, so no frame for exceptions. DrawGameObjects is called in each of the three branches instead of one shared place. Every branch still counts once and draws once
+Sexy.TodLib_Definition.obj	DefinitionLoadImage	different	443BE0	trace	One call of an empty function passes one argument less
+Lawn_Widget_GameSelector.obj	GameSelector::GameSelector	different	448CB0	tie	Two variables that receive results of one call change places on the stack, and the operands of one addition change places
+LawnApp.obj	LawnApp::LoadingThreadProc	different	4528E0	trace	One local object less, so a smaller frame and one state less for exceptions. Two calls of an empty function pass no text. Three more stores to a string that is not used again
+Lawn_Plant.obj	Plant::FindStarFruitTarget	different	45F470	query	Two squares are computed in the other order. The sum is the same
+Lawn_System_PlayerInfo.obj	PlayerInfo::LoadDetails	different	469400	tie	The registers esi and edi are exchanged in one part
+Lawn_System_PoolEffect.obj	PoolEffect::PoolEffectInitialize	different	469A60	trace	One local object less, so a smaller frame, one state less for exceptions and other registers
+Lawn_Projectile.obj	Projectile::ProjectileInitialize	different	46C730	goto	The end that two branches share stands in the other branch
+Sexy.TodLib_Reanimator.obj	ReanimatorEnsureDefinitionLoaded	different	4735E0	trace	One local object less, so a smaller frame, one state less for exceptions and other registers
+Sexy.TodLib_Reanimator.obj	ReanimatorLoadDefinitions	different	473750	trace	One local object less, so a smaller frame and one state less for exceptions. Two stores stand earlier
+Resources.obj	std::_Tree<std::_Tmap_traits<string,int,0> >::_Insert	different	4803D0	map	Passes one argument less to _Buynode
+Resources.obj	std::_Tree<std::_Tmap_traits<string,int,0> >::erase	different	4809F0	map	Contains the code of _Min. Other registers
+Resources.obj	std::_Tree<std::_Tmap_traits<string,int,0> >::_Buynode	different	480D10	map	One parameter less. All callers passed 0, and here the function stores 0 itself
+Sexy.TodLib_TodCommon.obj	TodResourceManager::TodLoadNextResource	different	513330	trace	Two calls of an empty function pass one argument less
+Sexy.TodLib_TodParticle.obj	TodParticleLoadADef	different	515640	trace	One local object less, so a smaller frame, one state less for exceptions and other registers
+Sexy.TodLib_TodParticle.obj	TodParticleLoadDefinitions	different	515CE0	trace	One local object less, so no frame for exceptions
+Sexy.TodLib_Trail.obj	TrailLoadADef	different	51B830	trace	One local object less, so a smaller frame, one state less for exceptions and other registers. Three more stores to a string that is not used again
+Sexy.TodLib_Trail.obj	TrailLoadDefinitions	different	51B960	trace	One local object less, so a smaller frame, one state less for exceptions and other registers
+SexyAppFramework_SexyAppBase.obj	Sexy::SexyAppBase::ShowMemoryUsage	different	54F0E0	tie	The registers esi and edi are exchanged in one part, and two stores change places
+SexyAppFramework_GraphicsBuild.obj	Sexy::DDInterface::CreateSurface	different	561410	tie	Two loads from the stack change places
+SexyAppFramework_GraphicsBuild.obj	Sexy::Graphics::DrawImage	different	587150	image	The stack frame is not aligned. Other registers
+SexyAppFramework_GraphicsBuild.obj	Sexy::Graphics::DrawImage	different	587270	image	The stack frame is not aligned. Other registers and another order. Two calls of floor go through floorf, which makes the same conversions
+SexyAppFramework_MiscBuildBase.obj	std::basic_string<wchar_t,std::char_traits<wchar_t> >::assign	different	5C4770	wide	The linker takes the version of the runtime library instead of one compiled here. It does the same with calls of small functions
+Resources.obj	std::_Tree<std::_Tmap_traits<string,int,0> >::_Min	archived	4811F0	map	Now a part of erase, its only caller
+LIBCMT:exsup3.obj	__except_handler3	archived	639C98	trace	Not loaded. Nothing in the regular build refers to it either
+LIBCMT:exsup3.obj	__seh_longjmp_unwind@4	archived	639D96	trace	Not loaded. Nothing in the regular build refers to it either
+LIBCMT:calldtor.obj	_CallDestructExceptionObject	archived	63B850	trace	Not loaded. In the regular build, only __except_handler3 calls it
+LIBCMT:eh3valid.obj	_ValidateScopeTableHandlers	archived	63B890	trace	Not loaded. In the regular build, only __ValidateEH3RN calls it
+LIBCMT:eh3valid.obj	__ValidateEH3RN	archived	63B950	trace	Not loaded. In the regular build, only __except_handler3 calls it
+ImageLib_ImageLib.obj	ImageLib::CloseJPEG2000	target	5D0080	order	Uses loadFuncs, a variable of one byte. Only the data behind it differ
+ImageLib_ImageLib.obj	GetJPEG2000Image	target	5D0110	order	Uses loadFuncs, a variable of one byte. Only the data behind it differ
+CIL library: CIL module	_png_format_buffer	target	5E5AA0	order	Reads a table of 16 digits. Only the data behind it differ
+LIBCMT:output.obj	__output_l	target	62BD35	order	Its table starts 32 bytes behind this address. Only the data in front of it differ
+LIBCMT:log10.obj	__CIlog10_default	tail		trace	The code is equal. In the regular build, the next object file, exsup3.obj, begins behind it with the 8 bytes VC20XC00. It is not loaded here
+LIBCMT:tzset.obj	_cvtdate	target	62DB70	order	The value in front of a table of month days is 6,975, as in the original. It is 16 in the regular build. The two lookups would only read it for month 0
+CIL library: CIL module	ehhandler of CreditScreen::Draw	target	64EB0F	block	The table of states for exceptions has 6 entries instead of 14. The others belong to a block that never runs
+Sexy.TodLib_TodDebug.obj	TodHesitationBracket::TodHesitationBracket	moved	44F400	trace	An empty function. The linker merges it with other empty functions and here names another one
+LIBCMT:outputs.obj	_write_char	moved	6342C8	order	Equal functions in two objects of the runtime library. The linker names the other one
+LIBCMT:outputs.obj	_write_multi_char	moved	6342FB	order	Equal functions in two objects of the runtime library. The linker names the other one
+LIBCMT:output.obj	_write_string	moved	63431F	order	Equal functions in two objects of the runtime library. The linker names the other one

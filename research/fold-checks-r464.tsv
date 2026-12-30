@@ -1,0 +1,4 @@
+trial	candidates	references	relocations	cycle_dependent	updated_keys	groups	members	replacements	by_scan	by_recursion	selected_later	replaced_bytes	common_candidates	changed_representative	no_longer_kept	newly_kept	order_sha256	groups_sha256
+baseline	13461	104694	87142	7569	1126	273	811	538	515	23	6	32149	-	-	-	-	9a9030bbd3e2111046c4b9f7f873fef73a51ffab7e9be859e830e4f03ceab2b9	ea191ffaf63ec1fc2fa50ce0ddfc2d8f762bce59b12e5ded1988cbd917a17e9c
+drop_1	13460	104691	87140	7569	1126	273	811	538	515	23	7	32149	13460	539	162	162	d89c6a0b6bb6c403d34ff94d2de9b81161536eebbe3920d0ac81b4540d5c30cc	e8193196abe85c858a2f374a34c93ff8dac6eab95d1e4e360254754e25fcab02
+move_1_before_6	13461	104694	87142	7569	1126	273	811	538	515	23	10	32149	13461	510	154	154	d8d4375366b483caf55f927f8790f35bcfb1230ec56f5c6d24eb8c111b69e271	9facef5bbc05d78e4eb030aed4ffc4f45c6121440402b2a1fe865738f4571a43

@@ -1,0 +1,11 @@
+# Member functions that the compiler generates.  The source has no body for them, so they cannot have an address comment.
+# Columns: decorated name, address in the original (hexadecimal), name to show.
+# Plant declares no constructor.  The original has its constructor right after the first function that uses it.
+??0Plant@@QAE@XZ	401B20	Plant::Plant
+# LawnEditWidget declares no destructor.  456700 is its deleting destructor.
+??_GLawnEditWidget@@UAEPAXI@Z	456700	LawnEditWidget::`deleting dtor'
+# Deleting destructors: the destructor has the address comment, but both builds inline it into the deleting destructor
+# and have no separate destructor.
+??_GTrailHolder@@QAEPAXI@Z	4455A0	TrailHolder::`deleting dtor'
+??_GProfileMgr@@UAEPAXI@Z	46A780	ProfileMgr::`deleting dtor'
+??_GImitaterDialog@@UAEPAXI@Z	482CE0	ImitaterDialog::`deleting dtor'

@@ -1,0 +1,14 @@
+diff --git a/Lawn/Widget/ImitaterDialog.h b/Lawn/Widget/ImitaterDialog.h
+index 493a17994318d88338be27e4341068d1a4bf55a4..045d8bf2500d19a3ea91104f4f1b37802904572c 100644
+--- a/Lawn/Widget/ImitaterDialog.h
++++ b/Lawn/Widget/ImitaterDialog.h
+@@ -22,7 +22,7 @@ public:
+     void                    ShowToolTip();
+     /*inline*/ void         RemoveToolTip();
+     virtual void            MouseDown(int x, int y, int theClickCount);
+-    virtual void            MouseUp(int x, int y, int theClickCount) { ; }
++    virtual void            MouseUp(int x, int y, int theClickCount);
+ };
+ 
+ #endif
+\ No newline at end of file

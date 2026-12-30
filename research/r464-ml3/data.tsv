@@ -1,0 +1,7 @@
+kind	build	address	length	content	difference
+exceptions	archived	695F68	1	06	Exception tables of CreditScreen::Draw
+exceptions	archived	695F78	1	08	Exception tables of CreditScreen::Draw
+exceptions	archived	695F88	1	0a	Exception tables of CreditScreen::Draw
+exceptions	archived	695F98	1	0c	Exception tables of CreditScreen::Draw
+exceptions	archived	695FA0	5	220593190e	Exception tables of CreditScreen::Draw
+behind	both	695FA4	16	0e000000305f69000000000000000000	Exception tables of CreditScreen::Draw

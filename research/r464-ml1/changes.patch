@@ -1,0 +1,411 @@
+--- a/src/ConstEnums.h
++++ b/src/ConstEnums.h
+@@ -622,7 +622,7 @@
+     NOT_RECOMMENDED_FOR_CHALLENGE,
+     NOT_RECOMMENDED_AT_NIGHT
+ };
+-enum PacketUpgrade  // 上游没有这个列举；照测试版 PDB 写（LF_ENUM 0x4D89，底层型别 int，值照记录）；位置是选的（本档照字母次序）。测试版第一个用到 7～10_MAX 的是 StoreScreen.obj，第一个用到 6_MAX 的是 CutScene.obj；哪一句用到看不出来，CutScene.cpp 与 StoreScreen.cpp 里的用法是推测的，其余地方仍写数字
++enum PacketUpgrade  // 上游没有这个列举；照测试版 PDB 写（LF_ENUM 0x4D89，底层型别 int，值照记录）；用到的地方仍写数字；位置是选的（本档照字母次序）
+ {
+     PACKET_UPGRADE_6_MAX = 0,
+     PACKET_UPGRADE_7_MAX = 1,
+--- a/src/Lawn/CutScene.cpp
++++ b/src/Lawn/CutScene.cpp
+@@ -730,7 +730,7 @@
+ bool CutScene::CanGetPacketUpgrade()  //0x43A820
+ {
+ 	int aCost = StoreScreen::GetItemCost(StoreItem::STORE_ITEM_PACKET_UPGRADE);
+-	if (mApp->mPlayerInfo->mPurchases[StoreItem::STORE_ITEM_PACKET_UPGRADE] == PacketUpgrade::PACKET_UPGRADE_6_MAX &&
++	if (mApp->mPlayerInfo->mPurchases[StoreItem::STORE_ITEM_PACKET_UPGRADE] == 0 &&
+ 		mApp->mPlayerInfo->mCoins >= aCost &&
+ 		mApp->mPlayerInfo->mDidntPurchasePacketUpgrade < 2)
+ 	{
+@@ -745,7 +745,7 @@
+ bool CutScene::CanGetSecondPacketUpgrade()  //0x43A890
+ {
+ 	int aCost = StoreScreen::GetItemCost(StoreItem::STORE_ITEM_PACKET_UPGRADE);
+-	if (mApp->mPlayerInfo->mPurchases[StoreItem::STORE_ITEM_PACKET_UPGRADE] == PacketUpgrade::PACKET_UPGRADE_7_MAX &&
++	if (mApp->mPlayerInfo->mPurchases[StoreItem::STORE_ITEM_PACKET_UPGRADE] == 1 &&
+ 		mApp->mPlayerInfo->mCoins >= aCost &&
+ 		mApp->mPlayerInfo->mDidntPurchasePacketUpgrade < 2)
+ 	{
+--- a/src/Lawn/MessageWidget.cpp
++++ b/src/Lawn/MessageWidget.cpp
+@@ -12,8 +12,8 @@
+ 
+ // 空行和行尾的说明是为了让语句落在测试版行号表的行上（例外：IsBeingDisplayed 低五行；机器码不同的 SetLabel、GetFont、Draw 只对上一部分）；断言把 __LINE__ 推进 TodAssertFailed 的参数，所以行号也是测试版机器码的一部分。增删行数不影响 1051。
+ 
+-const int SLIDE_OFF_TIME = 100;  // 测试版的 PDB 记录了这个常量（const int，100），所以写成 const 而不是 #define
+-const int MIN_MESSAGE_TIME = 100;  // 测试版的 PDB 记录了这个常量（const int，100），所以写成 const 而不是 #define
++#define SLIDE_OFF_TIME 100
++#define MIN_MESSAGE_TIME 100
+ 
+ 
+ 
+--- a/src/Lawn/Plant.cpp
++++ b/src/Lawn/Plant.cpp
+@@ -81,8 +81,8 @@
+ 
+ // 空行和行尾的说明是为了让语句落在测试版行号表的行上（没有对上的：PlantInitialize 的两个断言，测试版第 377、388 行，这里是第 379、390 行；StarFruitFire、DistanceToClosestZombie 的个别句子；机器码不同的函数的一部分句子）；断言把 __LINE__ 推进 TodAssertFailed 的参数，所以行号也是测试版机器码的一部分。增删行数不影响 1051。
+ 
+-const int RENDER_GROUP_PUMPKIN_BACK = 1;  // 测试版的 PDB 记录了这个常量（const int，1），所以写成 const 而不是 #define
+-const int WAKE_UP_TIME = 100;  // 测试版的 PDB 记录了这个常量（const int，100），所以写成 const 而不是 #define
++#define RENDER_GROUP_PUMPKIN_BACK 1
++#define WAKE_UP_TIME 100
+ 
+ 
+ 
+@@ -1144,7 +1144,7 @@
+ {
+     if (mRecentlyEatenCountdown > 0)
+         return true;
+-    if (IsSpiky() || MakesSun()) { }  // 占位（内容自编），结果不用：有这一句时内联的 Distance2D 先算 dx 的平方（同 1051 45F594 与测试版），拿掉后两条指令的次序相反。原版靠什么得到这个次序不知道
++    // 已拿掉自编内容：一般源码在这里有两个结果不用的查询
+     int aDamageRangeFlags = GetDamageRangeFlags(PlantWeapon::WEAPON_PRIMARY);
+     int aCenterStarX = mX + 40;
+     int aCenterStarY = mY + 40;
+--- a/src/Lawn/Projectile.cpp
++++ b/src/Lawn/Projectile.cpp
+@@ -132,7 +132,6 @@
+ 	mWidth = 40;
+ 	mHeight = 40;
+ 	mAnimTicksPerFrame = 0;
+-	bool aRandomFrame = false;  // 没有任何地方把它设成 true，说明见这一串分支的结尾
+ 
+ 	if (mProjectileType == ProjectileType::PROJECTILE_CABBAGE || mProjectileType == ProjectileType::PROJECTILE_BUTTER)
+ 	{
+@@ -183,17 +182,8 @@
+ 			mRotationSpeed = -mRotationSpeed;
+ 		}
+ 	}
+-	// aRandomFrame 一直是 false，所以下面的结果总是 0。有这个判断时，SNOWPEA 与 PUFF 两个分支共用的机器码尾段才会像 1051（46C910）和测试版（46746B）那样留在 SNOWPEA 分支。线索：测试版 1029 的行号表在这一串分支之后有 12 行空位，正好放得下；一个公开的 C# 版（从手机版移植而来）在同样的位置也有这样的旗标和判断。名字是选择的
+-
+-	if (aRandomFrame)
+-	{
+-		mAnimCounter = RandRangeInt(0, mNumFrames * mAnimTicksPerFrame);
+-	}
+-	else
+-	{
+-		mAnimCounter = 0;
+-	}
+-
++	// 已拿掉自编内容：一般源码在这里有一个旗标的判断，让 SNOWPEA 与 PUFF 两个分支共用的机器码尾段留在 SNOWPEA 分支
++	mAnimCounter = 0;
+ 	mX = (int)mPosX;
+ 	mY = (int)mPosY;
+ }
+--- a/src/Lawn/Widget/CreditScreen.cpp
++++ b/src/Lawn/Widget/CreditScreen.cpp
+@@ -1137,20 +1137,20 @@
+     {
+         g->DrawImageF(IMAGE_BRAIN, mBrainPosX, mBrainPosY);
+     }
+-    // 占位：下面这个永远不执行的区块，内容是自编的。有证据的只有例外处理表：原版 435B60 的表（FuncInfo 695FB0）有 14 个状态，
+-    //        没有下面这一段时编出来是 6 个、机器码相同——0＝aBackground2G，1～5＝五个区块里的 Graphics，多出来的 6～13 是四对（6→0、7→6；8→0、9→8；10→0、11→10；12→0、13→12），
+-    //        都没有解构动作。没有解构动作的状态是“带暂时物件、被编译器整段消掉的语句”留下的痕迹（不产生指令，字串也不留在映像里），一对＝一句里两个巢状的暂时物件。
+-    //        测试版 436AB0（FuncInfo 68D174）是 10 个状态，6～9 是四个单独的（N→0）；它的行号表在这个函数里有两段没有机器码：第 1133 行（g->ClipRect(48, 0, …)）
+-    //        到第 1181 行（if (aDrawDiscoLights)）之间 47 行、第 1232 行（大脑的 DrawImageF）到函数结尾第 1267 行之间 34 行，两段都排在五个 Graphics 之后，分不出是哪一段。
+-    //        原版写的是什么、在哪一段，都没有证据；这里放在函数结尾，四句、每句两个巢状的暂时物件（StrFormat 的回传值、由 c_str() 再建出来的 SexyString）。
+-    //        机器码不变，行为不变
+-    if (false)
+-    {
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-    }
++    // 已拿掉自编内容：一般源码在这里有一个永远不执行的区块，让例外处理表有 14 个状态，和原版相同
++
++
++
++
++
++
++
++
++
++
++
++
++
+ }
+ 
+ 
+--- a/src/Lawn/Widget/StoreScreen.cpp
++++ b/src/Lawn/Widget/StoreScreen.cpp
+@@ -377,7 +377,7 @@
+         return false;
+     else if (theStoreItem == STORE_ITEM_PACKET_UPGRADE)
+     {
+-        if (mApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] >= PACKET_UPGRADE_10_MAX)
++        if (mApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] >= 4)
+             return true;
+         return false;
+     }
+@@ -1331,7 +1331,7 @@
+         //        这样 aApp 在这一支里用了三次，内联之后仍是变数（每一处都在 eax）、mPlayerInfo 是暂存值（照轮替），和原版七个内联处相同
+         //        （41D1B2 DropLootPiece、43A820 CanGetPacketUpgrade、43A890 CanGetSecondPacketUpgrade、43CBD9 AdvanceCrazyDaveDialog、
+         //        43D052 MouseDown、43D5EA KeyDown、453F2E GetCrazyDaveText）
+-        if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == PACKET_UPGRADE_7_MAX)
++        if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == 1)
+         {
+             return 75;
+         }
+--- a/src/Sexy.TodLib/TodDebug.cpp
++++ b/src/Sexy.TodLib/TodDebug.cpp
+@@ -32,8 +32,8 @@
+ 
+ const bool gMemoryTrack = false;
+ const bool gMemoryGuards = false;
+-const int MAX_HESITATION_BUFFER_SIZE = 262144;  // 测试版的 PDB 记录了这个常量（const int，262144），所以写成 const 而不是 #define
+-const bool gTraceHesitationEnabled = false;  // 测试版的 PDB 记录了这个常量（const bool，false），所以写成 const 而不是 #define
++#define MAX_HESITATION_BUFFER_SIZE 262144
++#define gTraceHesitationEnabled false
+ 
+ 
+ 
+@@ -654,14 +654,14 @@
+ 	// [1051] 原版这个函数编出来只有 ret（0x44F400），但每个调用都留着、格式字串照样压栈（例：0x41689E）。
+ 	// 观察到的（小型 LTCG 实验）：函数体是“编译了、但走不到”的带副作用的代码时，LTCG 把函数体消成 ret，
+ 	// 却仍把它当成有副作用的函数——调用端的 call 与实参都保留。
+-	// 开关是测试版的常量；后面的内容是推测的，只用测试版类型记录里的成员
+-	if (!gTraceHesitationEnabled)
+-		return;
+-
+-	va_list argList;
+-	va_start(argList, theFormat);
+-	TodVsnprintf(gHesitation.mText + gHesitation.mCurrentPos, MAX_HESITATION_BUFFER_SIZE - gHesitation.mCurrentPos, theFormat, argList);
+-	va_end(argList);
++	// 已拿掉自编内容：函数体是空的。原版的内容已被消掉，无从得知
++
++
++
++
++
++
++
+ 
+ 
+ 
+@@ -678,13 +678,13 @@
+ 	// 每个使用处都是 push 格式字串（有引数的先 push 引数）/ lea eax,[对象] / call 0x44F400 / add esp,4 或 8，之后登记异常状态
+ 	// （例：Board::Update 0x415D5C～0x415D6F：mov dword ptr [esp+110h],0）。
+ 	// 和 TodHesitationTrace 一样：函数体是走不到的带副作用的代码（用到 theFormat，所以格式字串照样压栈）。
+-	if (!gTraceHesitationEnabled)
+-		return;
+-	va_list argList;
+-	va_start(argList, theFormat);
+-	TodVsnprintf(mMessage, MAX_HESITATION_MESSAGE_SIZE, theFormat, argList);
+-	va_end(argList);
+-	mBracketStartTime = (int)gHesitation.mTimer.GetDuration();
++	// 已拿掉自编内容：函数体是空的
++
++
++
++
++
++
+ }
+ 
+ 
+@@ -702,14 +702,14 @@
+ // 原为 TodDebug.h 里的 inline { ; }：测试版 TodDebug.cpp 第 691～705 行（发行版是空函数，合并在 50F280）
+ void TodHesitationBracket::EndBracket()
+ {
+-	if (!gTraceHesitationEnabled)
+-		return;
+-	TodHesitationTrace(mMessage);
+ }
+ TodHesitationBracket::~TodHesitationBracket()
+ {
+-	EndBracket();
+-}
++	// 已拿掉自编内容：函数体是空的
++
++
++}
++
+ 
+ 
+ 
+@@ -781,7 +781,7 @@
+ // [1051] 原版的析构函数是独立的函数（只有 ret，不取 this，也并在 0x44F400）：正常路径上没有调用，
+ // 但每个使用处都登记了异常状态，展开小函数直接 jmp 0x44F400（例：Board::Update 的 0x64FA30）。
+ // 函数体若真的是空的，LTCG 会连异常状态一起消掉（小型 LTCG 实验）；走不到的带副作用的代码才会留下。
+-// 开关 gTraceHesitationEnabled 和 EndBracket 的名字取自测试版；开关关着时走不到的内容是推测的。格式化用 TodVsnprintf 而不是 _vsnprintf：推测 1051 有一处走不到的代码引用了用 __try 的函数，libcmt 的 exsup3.obj、eh3valid.obj、calldtor.obj 才会进连结（1051 里有这三个成员的机器码、没有任何引用；见 TodCommon.cpp 的 TodVsnprintf）。
++// 这个版本里函数体是空的，所以使用处没有登记异常状态，和 1051 不同。
+ //
+ // ---- TodAssertFailed ----
+ // 上游的过滤式只有 exp = GetExceptionInformation()，TodReportError(exp, aFormattedMsg) 写在 __except 的区块里——过滤式回传 EXCEPTION_CONTINUE_EXECUTION，那个区块永远走不到。测试版 50F7E0 在过滤式里呼叫 TodReportError，传的是 aBuffer（lea edx,[ebp-81Ch]，PDB 的 aBuffer 在 ebp-2076），区块是空的。【会改变行为，只限 _DEBUG／BETA_BUILD】断言失败时真的会呼叫 TodReportError（_DEBUG 时等于呼叫 SEHCatcher::UnhandledExceptionFilter）
+--- a/src/SexyAppFramework/Common.cpp
++++ b/src/SexyAppFramework/Common.cpp
+@@ -639,19 +639,19 @@
+ struct CharToCharFunc
+ {
+ 	static char Conv(char theChar) { return theChar; }
+-	static const char* Conv(const char* theString) { return theString; }	// 新增（推测的），见下面 CharToWCharFunc 的说明
++
+ };
+ 
+-// 上游没有这一段（自编内容）。1051 的 MiscBuildBase 样板实体区有 wstring::assign(个数, 字元)（5C4770，152 字节）、_String_iterator<wchar_t>::operator+（5C46A0）与
+-//        _String_const_iterator<wchar_t>::operator+=（5C4880），排在 string::operator=(字元)（5C4660）之后、_Transform（5C48E0）之前；测试版 map 也有
+-//        （59ED40、59E530、59CE70，MiscBuild.obj）。由此推测 GetPathFrom_ 还有一个宽字串的实体（没有人调用，映像里没有它的机器码）：不用 /GL 编，有它时
+-//        这三个函数的前后和测试版 map 相同，没有它时目标档里没有这个 assign。型别名 CharToWCharFunc、两个型别的 Conv(const char*)、宽字串的
+-//        Sexy::GetPathFrom 多载都是推测的，原版的写法无从得知
+-struct CharToWCharFunc
+-{
+-	static wchar_t Conv(char theChar) { return (wchar_t)theChar; }
+-	static std::wstring Conv(const char* theString) { return Sexy::StringToWString(theString); }
+-};
++// 已拿掉自编内容：一般源码在这里有 CharToWCharFunc，下面还有一个宽字串的 GetPathFrom
++
++
++
++
++
++
++
++
++
+ 
+ // [1051] 原版的 GetPathFrom（5B0520）只是 23 字节的转发，本体 5C3630（2566 字节）排在样板实体区
+ // （5C35C0 operator==<wchar_t> 之后、5C4190 operator+<char> 之前）；GetFileName、GetFileDir 也一样。
+@@ -666,7 +666,7 @@
+ 	if ((theRelPath.length() >= 2) && (theRelPath[1] == CharFunc::Conv(':')))
+ 		return theRelPath;
+ 
+-	typename T::value_type aSlashChar = CharFunc::Conv('/');	// 原为 char aSlashChar（宽字串的实体要宽字元）
++	char aSlashChar = CharFunc::Conv('/');
+ 
+ 	if ((theRelPath.find(CharFunc::Conv('\\')) != -1) || (theDir.find(CharFunc::Conv('\\')) != -1))
+ 		aSlashChar = CharFunc::Conv('\\');	
+@@ -701,16 +701,16 @@
+ 
+ 		aTempRelPath.erase(aTempRelPath.begin(), aTempRelPath.begin() + aFirstSlash + 1);						
+ 
+-		if (aChDir.compare(CharFunc::Conv("..")) == 0)	// 原为 compare("..")：字串常值也经过 CharFunc，以下四处相同
++		if (aChDir.compare("..") == 0)
+ 		{			
+ 			int aLastDirStart = aNewPath.length() - 1;
+ 			while ((aLastDirStart > 0) && (aNewPath[aLastDirStart-1] != CharFunc::Conv('\\')) && (aNewPath[aLastDirStart-1] != CharFunc::Conv('/')))
+ 				aLastDirStart--;
+ 
+ 			T aLastDir = aNewPath.substr(aLastDirStart, aNewPath.length() - aLastDirStart - 1);
+-			if (aLastDir.compare(CharFunc::Conv("..")) == 0)	//
++			if (aLastDir.compare("..") == 0)
+ 			{
+-				aNewPath += CharFunc::Conv("..");	//
++				aNewPath += "..";
+ 				aNewPath += aSlashChar;
+ 			}
+ 			else
+@@ -718,12 +718,12 @@
+ 				aNewPath.erase(aNewPath.begin() + aLastDirStart, aNewPath.end());
+ 			}
+ 		}		
+-		else if (aChDir.compare(CharFunc::Conv("")) == 0)	//
++		else if (aChDir.compare("") == 0)
+ 		{
+ 			aNewPath = aSlashChar;
+ 			break;
+ 		}
+-		else if (aChDir.compare(CharFunc::Conv(".")) != 0)	//
++		else if (aChDir.compare(".") != 0)
+ 		{
+ 			aNewPath += aChDir + aSlashChar;
+ 			break;
+@@ -762,12 +762,12 @@
+ 	return GetPathFrom_<std::string, CharToCharFunc>(theRelPath, theDir);
+ }
+ 
+-// 宽字串的多载（推测的，见上面 CharToWCharFunc 的说明）：没有人调用，只让 GetPathFrom_ 多一个宽字串的实体。声明放在这里，不动 Common.h
+-namespace Sexy { std::wstring GetPathFrom(const std::wstring& theRelPath, const std::wstring& theDir); }
+-std::wstring Sexy::GetPathFrom(const std::wstring& theRelPath, const std::wstring& theDir)
+-{
+-	return GetPathFrom_<std::wstring, CharToWCharFunc>(theRelPath, theDir);
+-}
++
++
++
++
++
++
+ 
+ bool Sexy::AllowAllAccess(const std::string& theFileName)
+ {
+--- a/src/SexyAppFramework/Graphics.cpp
++++ b/src/SexyAppFramework/Graphics.cpp
+@@ -1351,29 +1351,29 @@
+ 	return aHeight;	
+ }
+ 
+-// 上游没有这一段（自编内容）。以下 11 行（UnusedIntMapOwner 与 MakeUnusedIntMapOwner）没有人调用，映像里也没有它们的机器码、
++// 已拿掉自编内容：一般源码在下面有 11 行（UnusedIntMapOwner 与 MakeUnusedIntMapOwner），没有人调用，映像里也没有它们的机器码、
+ //        虚函数表或名称；它们只让编译器“看得到有人复制 std::map<std::string, int>”。1051 的这一族 map 函数是这样编出来的：_Insert（4803D0）与
+ //        五个参数的 _Buynode（480D10，ret 14h）把节点颜色当参数传，_Min（4811F0）自成一个函数（只有 erase 4809F0 调用）——只有复制整棵树的
+ //        _Tree::_Copy 会传不是常数的颜色。由此推测（没有直接的证据）：1051 有一段编译过、但没有连进映像的代码复制了这种 map，很可能在没有公开的
+ //        PopAnim.cpp（见 docs/ml5-attempts.zh-CN.md 的“界面控件的更长清单”；映像、测试版 0.9.9.1029 的型别记录与 map 里都没有它的名字）。有这 11 行时，上面四个函数与 1051 逐指令相同。
+ //        类型名、成员名、函数名、写法、放在这个档案都是自编的；1051 的机器码只间接支持“编译时看得到这样一段复制”
+-class UnusedIntMapOwner
+-{
+-public:
+-	std::map<std::string, int> mMap;
+-	virtual ~UnusedIntMapOwner() {}
+-	virtual void CopyFrom(const UnusedIntMapOwner& theOther) { mMap = theOther.mMap; }
+-};
+-void MakeUnusedIntMapOwner()
+-{
+-	UnusedIntMapOwner anOwner;
+-}
+-
+-// 上游没有这一段（自编内容）。以下 2 行（UnusedImageDrawer 与 MakeUnusedImageDrawer）同样没有人调用、映像里不留任何东西；
++
++
++
++
++
++
++
++
++
++
++
++
++// 已拿掉自编内容：一般源码在下面有 2 行（UnusedImageDrawer 与 MakeUnusedImageDrawer），同样没有人调用、映像里不留任何东西；
+ //        它们只让编译器“看得到有一个虚函数调用 DrawImage(Image*, int, int) 而自己不对齐堆栈”。1051 的 DrawImage(Image*, int, int)（587150）
+ //        开头是 and esp,-8，DrawImage(Image*, int, int, const Rect&)（587270）开头是 and esp,-40h 并把 floorf 内嵌进来：两个都自己对齐。由此推测（没有直接的证据），
+ //        1051 有一个编译过、没有连进映像、自己不对齐的函数调用 587150，很可能是 CursorWidget.cpp 的 CursorWidget::Draw（见 docs/ml5-attempts.zh-CN.md 的“界面控件的更长清单”）。
+ //        有这 2 行时，587150 与 587270 和 1051 逐指令相同。
+ //        类型名、函数名、写法、放在这个档案都是自编的；1051 的机器码只间接支持“有这样一个调用者”
+-struct UnusedImageDrawer { virtual void Draw(Graphics* g, Image* theImage) { g->DrawImage(theImage, 0, 0); } };
+-void MakeUnusedImageDrawer() { UnusedImageDrawer aDrawer; }
++
++
+--- a/src/SexyAppFramework/ogg/mdct.c
++++ b/src/SexyAppFramework/ogg/mdct.c
+@@ -508,24 +508,4 @@
+   }
+ }
+ 
+-#include <io.h>
+-__declspec(selectany) int (__cdecl * const t18_chmod_ref)(const char *, int) = &_chmod;
+-__declspec(selectany) int (__cdecl * const t18_wchmod_ref)(const wchar_t *, int) = &_wchmod;
+-/* INVENTED CONTENT.
+- *
+- *
+- * The three lines above (511-513: the include of <io.h> and the two constant
+- * function pointers t18_chmod_ref and t18_wchmod_ref) have no source in the
+- * original game.  Nothing refers to the two pointers and the linker drops them
+- * (/OPT:REF): none of their code or data stays in the image and behaviour does
+- * not change.  Their effect is at link time: chmod.obj and wchmod.obj are
+- * loaded from LIBCMT and bring four KERNEL32 import records with them, and
+- * with these the two counts of the Rich header (C objects 220, import records
+- * 302) equal those of 1.0.0.1051.  Loading the two extra members also changes
+- * the arrangement of the image.
+- * Only "two more C objects and four more import records" is backed by
+- * 1.0.0.1051.  The two names, the choice of _chmod and _wchmod, the way it is
+- * written and the place in this file are chosen; what 1.0.0.1051 really
+- * loaded in addition is not known.  Do not read these lines as a record of the
+- * original source.
+- */
++/* Invented content removed: the regular source has an include and two constant function pointers here. */

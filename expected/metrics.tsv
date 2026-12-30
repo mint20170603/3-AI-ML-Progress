@@ -1,0 +1,66 @@
+sample_id	reference_id	rule_id	level	metric	value	unit	denominator	scope	source
+r464-regular	1051-en	pe-prefix	ML4	matching_bytes	248	bytes	248	before_pe_header	docs/verification.md#pe-content
+r464-regular	1051-en	imports	ML4	matched	276	entries	276	pe_import_table	docs/verification.md#pe-content
+r464-regular	1051-en	imports	ML4	dll_count	10	dlls		pe_import_table	docs/verification.md#pe-content
+r464-regular	1051-en	imports	ML4	by_ordinal	17	entries	276	pe_import_table	docs/verification.md#pe-content
+r464-regular	1051-en	imports	ML4	by_name	259	entries	276	pe_import_table	docs/verification.md#pe-content
+r464-regular	1051-en	resources	ML4	matching_bytes	221184	bytes	221184	.rsrc	docs/verification.md#pe-content
+r464-regular	1051-en	entry	ML5	rva_lower_by	319	bytes		entry_point	docs/verification.md#addresses-and-sections
+r464-regular	1051-en	section-headers	ML6	matching_fields	39	fields	40	ordered_sections	docs/verification.md#addresses-and-sections
+r464-regular	1051-en	section-headers	ML6	virtual_size_smaller_by	16	bytes		.rdata	docs/verification.md#addresses-and-sections
+r464-regular	1051-en	exclude-build-and-signature	ML7	differing_bytes	2392809	bytes	3002337	common_range	docs/verification.md#byte-comparisons
+r464-regular	1051-en	exclude-signature	ML8	differing_bytes	2392833	bytes	3002361	common_range	docs/verification.md#byte-comparisons
+r464-regular	1051-en	whole-file	ML9	differing_bytes	2392839	bytes	3002368	common_range	docs/verification.md#byte-comparisons
+r464-regular	1051-en	whole-file	ML9	missing_tail_bytes	5432	bytes		original_tail	docs/verification.md#byte-comparisons
+r464-ml1	1051-en	pe-prefix	ML4	matching_bytes	148	bytes	248	before_pe_header	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	imports	ML4	matched	276	entries	276	pe_import_table	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	imports	ML4	dll_count	10	dlls		pe_import_table	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	imports	ML4	by_ordinal	17	entries	276	pe_import_table	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	imports	ML4	by_name	259	entries	276	pe_import_table	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	resources	ML4	matching_bytes	221163	bytes	221184	.rsrc	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	entry	ML5	rva_lower_by	975	bytes		entry_point	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	section-headers	ML6	matching_fields	30	fields	40	ordered_sections	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	section-headers	ML6	virtual_size_smaller_by	640	bytes		.rdata	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	exclude-build-and-signature	ML7	differing_bytes	2745421	bytes	2998241	common_range	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	exclude-signature	ML8	differing_bytes	2745445	bytes	2998265	common_range	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	whole-file	ML9	differing_bytes	2745451	bytes	2998272	common_range	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml1	1051-en	whole-file	ML9	missing_tail_bytes	9528	bytes		original_tail	research/r464-ml1/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	pe-prefix	ML4	matching_bytes	146	bytes	248	before_pe_header	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	imports	ML4	matched	276	entries	276	pe_import_table	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	imports	ML4	dll_count	10	dlls		pe_import_table	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	imports	ML4	by_ordinal	17	entries	276	pe_import_table	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	imports	ML4	by_name	259	entries	276	pe_import_table	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	resources	ML4	matching_bytes	221184	bytes	221184	.rsrc	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	entry	ML5	rva_lower_by	319	bytes		entry_point	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	section-headers	ML6	matching_fields	39	fields	40	ordered_sections	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	section-headers	ML6	virtual_size_smaller_by	80	bytes		.rdata	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	exclude-build-and-signature	ML7	differing_bytes	2307077	bytes	3002337	common_range	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	exclude-signature	ML8	differing_bytes	2307101	bytes	3002361	common_range	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	whole-file	ML9	differing_bytes	2307108	bytes	3002368	common_range	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml3	1051-en	whole-file	ML9	missing_tail_bytes	5432	bytes		original_tail	research/r464-ml3/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	pe-prefix	ML4	matching_bytes	248	bytes	248	before_pe_header	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	imports	ML4	matched	276	entries	276	pe_import_table	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	imports	ML4	dll_count	10	dlls		pe_import_table	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	imports	ML4	by_ordinal	17	entries	276	pe_import_table	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	imports	ML4	by_name	259	entries	276	pe_import_table	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	resources	ML4	matching_bytes	221184	bytes	221184	.rsrc	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	entry	ML5	rva_lower_by	0	bytes		entry_point	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	section-headers	ML6	matching_fields	40	fields	40	ordered_sections	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	section-headers	ML6	virtual_size_smaller_by	0	bytes		.rdata	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	exclude-build-and-signature	ML7	differing_bytes	0	bytes	3002337	common_range	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	exclude-signature	ML8	differing_bytes	23	bytes	3002361	common_range	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	whole-file	ML9	differing_bytes	30	bytes	3002368	common_range	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml7	1051-en	whole-file	ML9	missing_tail_bytes	5432	bytes		original_tail	research/r464-ml7/README.md#how-far-is-it-from-the-original
+r464-ml9	1051-en	pe-prefix	ML4	matching_bytes	248	bytes	248	before_pe_header	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	imports	ML4	matched	276	entries	276	pe_import_table	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	imports	ML4	dll_count	10	dlls		pe_import_table	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	imports	ML4	by_ordinal	17	entries	276	pe_import_table	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	imports	ML4	by_name	259	entries	276	pe_import_table	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	resources	ML4	matching_bytes	221184	bytes	221184	.rsrc	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	entry	ML5	rva_lower_by	0	bytes		entry_point	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	section-headers	ML6	matching_fields	40	fields	40	ordered_sections	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	section-headers	ML6	virtual_size_smaller_by	0	bytes		.rdata	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	exclude-build-and-signature	ML7	differing_bytes	0	bytes	3002337	common_range	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	exclude-signature	ML8	differing_bytes	0	bytes	3002361	common_range	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	whole-file	ML9	differing_bytes	0	bytes	3007800	common_range	docs/builds.md#the-bytes-of-the-original
+r464-ml9	1051-en	whole-file	ML9	missing_tail_bytes	0	bytes		original_tail	docs/builds.md#the-bytes-of-the-original

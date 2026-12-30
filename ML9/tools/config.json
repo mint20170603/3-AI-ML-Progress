@@ -1,0 +1,8 @@
+{
+  "level": "ML9",
+  "src": "src",
+  "product": "r464-ml7",
+  "original_exe": "original/popcapgame1.exe",
+  "vc8": "toolchain/vc8sp1",
+  "work": "work"
+}

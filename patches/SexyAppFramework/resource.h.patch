@@ -1,0 +1,17 @@
+diff --git a/SexyAppFramework/resource.h b/SexyAppFramework/resource.h
+index 236e8c0a9b4028664d08e47b7bcaa2b1bb9b7707..f6ca1aebc794c6a6facbd08fc36a59a6803ff8c8 100644
+--- a/SexyAppFramework/resource.h
++++ b/SexyAppFramework/resource.h
+@@ -1,8 +1,8 @@
+-//{{NO_DEPENDENCIES}}
+-// Microsoft Visual C++ Éú³ÉµÄ°üº¬ÎÄ¼ş¡£
+-// ¹© LawnProject.rc Ê¹ÓÃ
++ï»¿//{{NO_DEPENDENCIES}}
++// Microsoft Visual C++ ç”Ÿæˆçš„åŒ…å«æ–‡ä»¶ã€‚
++// ä¾› LawnProject.rc ä½¿ç”¨
+ //
+-#define IDC_CURSOR1                     102
++#define IDC_CURSOR1                     104
+ 
+ // Next default values for new objects
+ // 

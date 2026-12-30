@@ -1,0 +1,8 @@
+{
+  "level": "ML7",
+  "src": "src",
+  "product": "r464-ml7",
+  "product_exe": "product/PlantsVsZombies.exe",
+  "vc8": "toolchain/vc8sp1",
+  "work": "work"
+}

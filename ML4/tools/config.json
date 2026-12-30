@@ -1,0 +1,8 @@
+{
+  "level": "ML4",
+  "src": "src",
+  "product": "r464-regular",
+  "product_exe": "product/PlantsVsZombies.exe",
+  "vc8": "toolchain/vc8sp1",
+  "work": "work"
+}

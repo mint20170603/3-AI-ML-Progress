@@ -1,0 +1,4 @@
+trial	baseline	build	checks	product
+research/r464-ml1	r464	ml1	tables	ML1/product/PlantsVsZombies.exe
+research/r464-ml3	r464	ml3	tables	ML3/product/PlantsVsZombies.exe
+research/r464-ml7	r464	ml7	functions log levels	ML7/product/PlantsVsZombies.exe

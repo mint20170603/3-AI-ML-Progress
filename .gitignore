@@ -1,0 +1,27 @@
+# Git takes everything that is needed to build and verify: the source, the game
+# files, the products, the compiler and the tools.  The rules below leave out
+# what the tools write, local files, caches and editor files.
+#
+# Rules do not affect files that are already tracked, so check the file list
+# before each commit.
+
+# What the tools write, and /local/ for files of your own
+/work/
+/ML[13479]/work/
+/local/
+/out/
+/build/
+
+# Caches and editor files
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.ncb
+*.aps
+Thumbs.db
+desktop.ini
+.DS_Store

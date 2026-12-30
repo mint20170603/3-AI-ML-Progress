@@ -1,0 +1,22 @@
+diff --git a/Lawn/System/TypingCheck.h b/Lawn/System/TypingCheck.h
+index 6e0a9338313fedf3900e203d936ae8aedb577774..a7d1840566c9b635554b3f56f9a7d3de7348f5f6 100644
+--- a/Lawn/System/TypingCheck.h
++++ b/Lawn/System/TypingCheck.h
+@@ -11,14 +11,14 @@ protected:
+ 	std::string		mRecentTyping;
+ 
+ public:
+-	TypingCheck() : mPhrase() { }
++	TypingCheck();  // inline here in the upstream; the beta defines it in TypingCheck.cpp lines 10-11 (518280), before the other constructor
+ 	TypingCheck(const std::string& thePhrase);
+ 
+ 	void			SetPhrase(const std::string& thePhrase);
+-	/*inline*/ void	AddKeyCode(Sexy::KeyCode theKeyCode);
++	/*inline*/ void	AddKeyCode(Sexy::KeyCode theCode);
+ 	void			AddChar(char theChar);
+ 	/*inline*/ bool	Check();
+-	bool			Check(Sexy::KeyCode theKeyCode);
++	bool			Check(Sexy::KeyCode theCode);
+ };
+ 
+ #endif

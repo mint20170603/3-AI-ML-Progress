@@ -1,0 +1,92 @@
+--- a/src/Lawn/Widget/CreditScreen.cpp
++++ b/src/Lawn/Widget/CreditScreen.cpp
+@@ -1137,20 +1137,20 @@
+     {
+         g->DrawImageF(IMAGE_BRAIN, mBrainPosX, mBrainPosY);
+     }
+-    // 占位：下面这个永远不执行的区块，内容是自编的。有证据的只有例外处理表：原版 435B60 的表（FuncInfo 695FB0）有 14 个状态，
+-    //        没有下面这一段时编出来是 6 个、机器码相同——0＝aBackground2G，1～5＝五个区块里的 Graphics，多出来的 6～13 是四对（6→0、7→6；8→0、9→8；10→0、11→10；12→0、13→12），
+-    //        都没有解构动作。没有解构动作的状态是“带暂时物件、被编译器整段消掉的语句”留下的痕迹（不产生指令，字串也不留在映像里），一对＝一句里两个巢状的暂时物件。
+-    //        测试版 436AB0（FuncInfo 68D174）是 10 个状态，6～9 是四个单独的（N→0）；它的行号表在这个函数里有两段没有机器码：第 1133 行（g->ClipRect(48, 0, …)）
+-    //        到第 1181 行（if (aDrawDiscoLights)）之间 47 行、第 1232 行（大脑的 DrawImageF）到函数结尾第 1267 行之间 34 行，两段都排在五个 Graphics 之后，分不出是哪一段。
+-    //        原版写的是什么、在哪一段，都没有证据；这里放在函数结尾，四句、每句两个巢状的暂时物件（StrFormat 的回传值、由 c_str() 再建出来的 SexyString）。
+-    //        机器码不变，行为不变
+-    if (false)
+-    {
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-        g->DrawString(StrFormat(_S("%d"), mDrawCount).c_str(), 0, 0);
+-    }
++    // 已拿掉自编内容：一般源码在这里有一个永远不执行的区块，让例外处理表有 14 个状态，和原版相同
++
++
++
++
++
++
++
++
++
++
++
++
++
+ }
+ 
+ 
+--- a/src/Lawn/Widget/StoreScreen.cpp
++++ b/src/Lawn/Widget/StoreScreen.cpp
+@@ -1335,11 +1335,11 @@
+         {
+             return 75;
+         }
+-        else if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == 2)
++        else if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == PACKET_UPGRADE_8_MAX)
+         {
+             return 500;
+         }
+-        else if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == 3)
++        else if (aApp->mPlayerInfo->mPurchases[STORE_ITEM_PACKET_UPGRADE] + 1 == PACKET_UPGRADE_9_MAX)
+         {
+             return 2000;
+         }
+--- a/src/Sexy.TodLib/TodDebug.cpp
++++ b/src/Sexy.TodLib/TodDebug.cpp
+@@ -32,7 +32,7 @@
+ 
+ const bool gMemoryTrack = false;
+ const bool gMemoryGuards = false;
+-const int MAX_HESITATION_BUFFER_SIZE = 262144;  // 测试版的 PDB 记录了这个常量（const int，262144），所以写成 const 而不是 #define
++#define MAX_HESITATION_BUFFER_SIZE 262144
+ const bool gTraceHesitationEnabled = false;  // 测试版的 PDB 记录了这个常量（const bool，false），所以写成 const 而不是 #define
+ 
+ 
+--- a/src/SexyAppFramework/ogg/mdct.c
++++ b/src/SexyAppFramework/ogg/mdct.c
+@@ -508,24 +508,4 @@
+   }
+ }
+ 
+-#include <io.h>
+-__declspec(selectany) int (__cdecl * const t18_chmod_ref)(const char *, int) = &_chmod;
+-__declspec(selectany) int (__cdecl * const t18_wchmod_ref)(const wchar_t *, int) = &_wchmod;
+-/* INVENTED CONTENT.
+- *
+- *
+- * The three lines above (511-513: the include of <io.h> and the two constant
+- * function pointers t18_chmod_ref and t18_wchmod_ref) have no source in the
+- * original game.  Nothing refers to the two pointers and the linker drops them
+- * (/OPT:REF): none of their code or data stays in the image and behaviour does
+- * not change.  Their effect is at link time: chmod.obj and wchmod.obj are
+- * loaded from LIBCMT and bring four KERNEL32 import records with them, and
+- * with these the two counts of the Rich header (C objects 220, import records
+- * 302) equal those of 1.0.0.1051.  Loading the two extra members also changes
+- * the arrangement of the image.
+- * Only "two more C objects and four more import records" is backed by
+- * 1.0.0.1051.  The two names, the choice of _chmod and _wchmod, the way it is
+- * written and the place in this file are chosen; what 1.0.0.1051 really
+- * loaded in addition is not known.  Do not read these lines as a record of the
+- * original source.
+- */
++/* Invented content removed: the regular source has an include and two constant function pointers here. */

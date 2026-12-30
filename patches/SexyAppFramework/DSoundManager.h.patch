@@ -1,0 +1,20 @@
+diff --git a/SexyAppFramework/DSoundManager.h b/SexyAppFramework/DSoundManager.h
+index 540895d78860e1f0b85743d3494f459bff8f2a19..c97888d2c65915afc7be72fc363f61abab6e7c5a 100644
+--- a/SexyAppFramework/DSoundManager.h
++++ b/SexyAppFramework/DSoundManager.h
+@@ -1,4 +1,4 @@
+-#ifndef __DSOUNDMANAGER_H__
++﻿#ifndef __DSOUNDMANAGER_H__
+ #define __DSOUNDMANAGER_H__
+ 
+ #include "dsoundversion.h"
+@@ -34,6 +34,9 @@ protected:
+ 	bool					LoadAUSound(unsigned int theSfxID, const std::string& theFilename);
+ 	bool					WriteWAV(unsigned int theSfxID, const std::string& theFilename, const std::string& theDepFile);
+ 	bool					GetTheFileTime(const std::string& theDepFile, FILETIME* theFileTime);
++	// [1051] 原版有、1.30 没有的两个函数（名字有测试版的公开符号 ?WriteToSexyCache@DSoundManager@Sexy@@、?ReadFromSexyCache@DSoundManager@Sexy@@ 为证）：把音效写进 SexyCache（原版 5C70C0）、从 SexyCache 读回（原版 5C73B0）
++	bool					WriteToSexyCache(unsigned int theSfxID, const std::string& theFilename);
++	bool					ReadFromSexyCache(unsigned int theSfxID, const std::string& theFilename);
+ 	void					ReleaseFreeChannels();
+ 
+ public:

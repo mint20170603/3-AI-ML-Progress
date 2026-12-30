@@ -1,0 +1,13 @@
+diff --git a/Lawn/Widget/NewUserDialog.h b/Lawn/Widget/NewUserDialog.h
+index 428fc602a5da32b9053f437a348a7773b49fd933..5d2ed0a773387acc6c8425e56c54f654caba5b1e 100644
+--- a/Lawn/Widget/NewUserDialog.h
++++ b/Lawn/Widget/NewUserDialog.h
+@@ -20,7 +20,7 @@ public:
+ 	virtual void		RemovedFromManager(WidgetManager* theWidgetManager);
+ 	virtual void		Draw(Graphics* g);
+ 	virtual void		EditWidgetText(int theId, const SexyString& theString);
+-	virtual bool		AllowChar(int, SexyChar theChar);
++	virtual bool		AllowChar(int theId, SexyChar theChar);
+ 	SexyString			GetName();
+ 	void				SetName(const SexyString& theName);
+ };

@@ -1,0 +1,3 @@
+object	function	result	original	cause	difference
+CIL library: CIL module	ehhandler of CreditScreen::Draw	target	64EB0F	block	The table of states for exceptions has 6 entries instead of 14. The others belong to a block that never runs
+LIBCMT:output.obj	_write_string	moved	63431F	order	Equal functions in two objects of the runtime library. The linker names the other one

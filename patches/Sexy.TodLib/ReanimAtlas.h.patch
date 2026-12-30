@@ -1,0 +1,17 @@
+diff --git a/Sexy.TodLib/ReanimAtlas.h b/Sexy.TodLib/ReanimAtlas.h
+index edceb94c7bde3bb8d1c7dca68b1645a098827f5b..2803b1686e838adcdbff8feffa48f999723ee3b4 100644
+--- a/Sexy.TodLib/ReanimAtlas.h
++++ b/Sexy.TodLib/ReanimAtlas.h
+@@ -23,10 +23,10 @@ public:
+     Image*                          mOriginalImage;
+ 
+ public:
+-    ReanimAtlasImage() : mX(0), mY(0), mWidth(0), mHeight(0), mOriginalImage(nullptr){ }
++    ReanimAtlasImage() : mX(0), mY(0), mWidth(0), mHeight(0), mOriginalImage(NULL){ }
+ };
+ 
+-bool                                sSortByNonIncreasingHeight(const ReanimAtlasImage& image1, const ReanimAtlasImage& image2);
++//bool                                sSortByNonIncreasingHeight(const ReanimAtlasImage& image1, const ReanimAtlasImage& image2);  // here static in ReanimAtlas.cpp (beta 46A810)
+ 
+ class ReanimAtlas
+ {

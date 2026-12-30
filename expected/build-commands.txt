@@ -1,0 +1,473 @@
+set INCLUDE=<VC8>\VC\include;<VC8>\VC\PlatformSDK\Include;<SRC>\dx8sdk\include;<SRC>\Sexy.TodLib
+set LIB=<VC8>\VC\lib;<VC8>\VC\PlatformSDK\Lib;<SRC>\dx8sdk\lib
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YcPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Precompile.cod /Fo<OUT>\obj\Sexy.TodLib_Precompile.obj <SRC>\Sexy.TodLib\Precompile.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_ImageLib.cod /Fo<OUT>\obj\ImageLib_ImageLib.obj <SRC>\ImageLib\ImageLib.cpp
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_cdjpeg.cod /Fo<OUT>\obj\ImageLib_jpeg_cdjpeg.obj <SRC>\ImageLib\jpeg\cdjpeg.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcapimin.cod /Fo<OUT>\obj\ImageLib_jpeg_jcapimin.obj <SRC>\ImageLib\jpeg\jcapimin.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcapistd.cod /Fo<OUT>\obj\ImageLib_jpeg_jcapistd.obj <SRC>\ImageLib\jpeg\jcapistd.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jccoefct.cod /Fo<OUT>\obj\ImageLib_jpeg_jccoefct.obj <SRC>\ImageLib\jpeg\jccoefct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jccolor.cod /Fo<OUT>\obj\ImageLib_jpeg_jccolor.obj <SRC>\ImageLib\jpeg\jccolor.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcdctmgr.cod /Fo<OUT>\obj\ImageLib_jpeg_jcdctmgr.obj <SRC>\ImageLib\jpeg\jcdctmgr.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jchuff.cod /Fo<OUT>\obj\ImageLib_jpeg_jchuff.obj <SRC>\ImageLib\jpeg\jchuff.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcinit.cod /Fo<OUT>\obj\ImageLib_jpeg_jcinit.obj <SRC>\ImageLib\jpeg\jcinit.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcmainct.cod /Fo<OUT>\obj\ImageLib_jpeg_jcmainct.obj <SRC>\ImageLib\jpeg\jcmainct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcmarker.cod /Fo<OUT>\obj\ImageLib_jpeg_jcmarker.obj <SRC>\ImageLib\jpeg\jcmarker.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcmaster.cod /Fo<OUT>\obj\ImageLib_jpeg_jcmaster.obj <SRC>\ImageLib\jpeg\jcmaster.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcomapi.cod /Fo<OUT>\obj\ImageLib_jpeg_jcomapi.obj <SRC>\ImageLib\jpeg\jcomapi.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcparam.cod /Fo<OUT>\obj\ImageLib_jpeg_jcparam.obj <SRC>\ImageLib\jpeg\jcparam.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcphuff.cod /Fo<OUT>\obj\ImageLib_jpeg_jcphuff.obj <SRC>\ImageLib\jpeg\jcphuff.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcprepct.cod /Fo<OUT>\obj\ImageLib_jpeg_jcprepct.obj <SRC>\ImageLib\jpeg\jcprepct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jcsample.cod /Fo<OUT>\obj\ImageLib_jpeg_jcsample.obj <SRC>\ImageLib\jpeg\jcsample.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jctrans.cod /Fo<OUT>\obj\ImageLib_jpeg_jctrans.obj <SRC>\ImageLib\jpeg\jctrans.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdapimin.cod /Fo<OUT>\obj\ImageLib_jpeg_jdapimin.obj <SRC>\ImageLib\jpeg\jdapimin.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdapistd.cod /Fo<OUT>\obj\ImageLib_jpeg_jdapistd.obj <SRC>\ImageLib\jpeg\jdapistd.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdatadst.cod /Fo<OUT>\obj\ImageLib_jpeg_jdatadst.obj <SRC>\ImageLib\jpeg\jdatadst.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdatasrc.cod /Fo<OUT>\obj\ImageLib_jpeg_jdatasrc.obj <SRC>\ImageLib\jpeg\jdatasrc.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdcoefct.cod /Fo<OUT>\obj\ImageLib_jpeg_jdcoefct.obj <SRC>\ImageLib\jpeg\jdcoefct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdcolor.cod /Fo<OUT>\obj\ImageLib_jpeg_jdcolor.obj <SRC>\ImageLib\jpeg\jdcolor.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jddctmgr.cod /Fo<OUT>\obj\ImageLib_jpeg_jddctmgr.obj <SRC>\ImageLib\jpeg\jddctmgr.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdhuff.cod /Fo<OUT>\obj\ImageLib_jpeg_jdhuff.obj <SRC>\ImageLib\jpeg\jdhuff.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdinput.cod /Fo<OUT>\obj\ImageLib_jpeg_jdinput.obj <SRC>\ImageLib\jpeg\jdinput.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdmainct.cod /Fo<OUT>\obj\ImageLib_jpeg_jdmainct.obj <SRC>\ImageLib\jpeg\jdmainct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdmarker.cod /Fo<OUT>\obj\ImageLib_jpeg_jdmarker.obj <SRC>\ImageLib\jpeg\jdmarker.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdmaster.cod /Fo<OUT>\obj\ImageLib_jpeg_jdmaster.obj <SRC>\ImageLib\jpeg\jdmaster.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdmerge.cod /Fo<OUT>\obj\ImageLib_jpeg_jdmerge.obj <SRC>\ImageLib\jpeg\jdmerge.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdphuff.cod /Fo<OUT>\obj\ImageLib_jpeg_jdphuff.obj <SRC>\ImageLib\jpeg\jdphuff.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdpostct.cod /Fo<OUT>\obj\ImageLib_jpeg_jdpostct.obj <SRC>\ImageLib\jpeg\jdpostct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdsample.cod /Fo<OUT>\obj\ImageLib_jpeg_jdsample.obj <SRC>\ImageLib\jpeg\jdsample.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jdtrans.cod /Fo<OUT>\obj\ImageLib_jpeg_jdtrans.obj <SRC>\ImageLib\jpeg\jdtrans.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jerror.cod /Fo<OUT>\obj\ImageLib_jpeg_jerror.obj <SRC>\ImageLib\jpeg\jerror.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jfdctflt.cod /Fo<OUT>\obj\ImageLib_jpeg_jfdctflt.obj <SRC>\ImageLib\jpeg\jfdctflt.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jfdctfst.cod /Fo<OUT>\obj\ImageLib_jpeg_jfdctfst.obj <SRC>\ImageLib\jpeg\jfdctfst.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jfdctint.cod /Fo<OUT>\obj\ImageLib_jpeg_jfdctint.obj <SRC>\ImageLib\jpeg\jfdctint.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jidctflt.cod /Fo<OUT>\obj\ImageLib_jpeg_jidctflt.obj <SRC>\ImageLib\jpeg\jidctflt.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jidctfst.cod /Fo<OUT>\obj\ImageLib_jpeg_jidctfst.obj <SRC>\ImageLib\jpeg\jidctfst.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jidctint.cod /Fo<OUT>\obj\ImageLib_jpeg_jidctint.obj <SRC>\ImageLib\jpeg\jidctint.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jidctred.cod /Fo<OUT>\obj\ImageLib_jpeg_jidctred.obj <SRC>\ImageLib\jpeg\jidctred.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jmemmgr.cod /Fo<OUT>\obj\ImageLib_jpeg_jmemmgr.obj <SRC>\ImageLib\jpeg\jmemmgr.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jmemnobs.cod /Fo<OUT>\obj\ImageLib_jpeg_jmemnobs.obj <SRC>\ImageLib\jpeg\jmemnobs.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jquant1.cod /Fo<OUT>\obj\ImageLib_jpeg_jquant1.obj <SRC>\ImageLib\jpeg\jquant1.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jquant2.cod /Fo<OUT>\obj\ImageLib_jpeg_jquant2.obj <SRC>\ImageLib\jpeg\jquant2.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_jutils.cod /Fo<OUT>\obj\ImageLib_jpeg_jutils.obj <SRC>\ImageLib\jpeg\jutils.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdbmp.cod /Fo<OUT>\obj\ImageLib_jpeg_rdbmp.obj <SRC>\ImageLib\jpeg\rdbmp.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdcolmap.cod /Fo<OUT>\obj\ImageLib_jpeg_rdcolmap.obj <SRC>\ImageLib\jpeg\rdcolmap.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdgif.cod /Fo<OUT>\obj\ImageLib_jpeg_rdgif.obj <SRC>\ImageLib\jpeg\rdgif.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdppm.cod /Fo<OUT>\obj\ImageLib_jpeg_rdppm.obj <SRC>\ImageLib\jpeg\rdppm.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdrle.cod /Fo<OUT>\obj\ImageLib_jpeg_rdrle.obj <SRC>\ImageLib\jpeg\rdrle.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdswitch.cod /Fo<OUT>\obj\ImageLib_jpeg_rdswitch.obj <SRC>\ImageLib\jpeg\rdswitch.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_rdtarga.cod /Fo<OUT>\obj\ImageLib_jpeg_rdtarga.obj <SRC>\ImageLib\jpeg\rdtarga.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_transupp.cod /Fo<OUT>\obj\ImageLib_jpeg_transupp.obj <SRC>\ImageLib\jpeg\transupp.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_wrbmp.cod /Fo<OUT>\obj\ImageLib_jpeg_wrbmp.obj <SRC>\ImageLib\jpeg\wrbmp.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_wrgif.cod /Fo<OUT>\obj\ImageLib_jpeg_wrgif.obj <SRC>\ImageLib\jpeg\wrgif.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_wrppm.cod /Fo<OUT>\obj\ImageLib_jpeg_wrppm.obj <SRC>\ImageLib\jpeg\wrppm.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_wrrle.cod /Fo<OUT>\obj\ImageLib_jpeg_wrrle.obj <SRC>\ImageLib\jpeg\wrrle.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_jpeg_wrtarga.cod /Fo<OUT>\obj\ImageLib_jpeg_wrtarga.obj <SRC>\ImageLib\jpeg\wrtarga.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_png.cod /Fo<OUT>\obj\ImageLib_png_png.obj <SRC>\ImageLib\png\png.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngerror.cod /Fo<OUT>\obj\ImageLib_png_pngerror.obj <SRC>\ImageLib\png\pngerror.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngget.cod /Fo<OUT>\obj\ImageLib_png_pngget.obj <SRC>\ImageLib\png\pngget.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngmem.cod /Fo<OUT>\obj\ImageLib_png_pngmem.obj <SRC>\ImageLib\png\pngmem.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngpread.cod /Fo<OUT>\obj\ImageLib_png_pngpread.obj <SRC>\ImageLib\png\pngpread.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngread.cod /Fo<OUT>\obj\ImageLib_png_pngread.obj <SRC>\ImageLib\png\pngread.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngrio.cod /Fo<OUT>\obj\ImageLib_png_pngrio.obj <SRC>\ImageLib\png\pngrio.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngrtran.cod /Fo<OUT>\obj\ImageLib_png_pngrtran.obj <SRC>\ImageLib\png\pngrtran.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngrutil.cod /Fo<OUT>\obj\ImageLib_png_pngrutil.obj <SRC>\ImageLib\png\pngrutil.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngset.cod /Fo<OUT>\obj\ImageLib_png_pngset.obj <SRC>\ImageLib\png\pngset.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngtrans.cod /Fo<OUT>\obj\ImageLib_png_pngtrans.obj <SRC>\ImageLib\png\pngtrans.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngvcrd.cod /Fo<OUT>\obj\ImageLib_png_pngvcrd.obj <SRC>\ImageLib\png\pngvcrd.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngwio.cod /Fo<OUT>\obj\ImageLib_png_pngwio.obj <SRC>\ImageLib\png\pngwio.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngwrite.cod /Fo<OUT>\obj\ImageLib_png_pngwrite.obj <SRC>\ImageLib\png\pngwrite.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngwtran.cod /Fo<OUT>\obj\ImageLib_png_pngwtran.obj <SRC>\ImageLib\png\pngwtran.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_png_pngwutil.cod /Fo<OUT>\obj\ImageLib_png_pngwutil.obj <SRC>\ImageLib\png\pngwutil.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_adler32.cod /Fo<OUT>\obj\ImageLib_zlib_adler32.obj <SRC>\ImageLib\zlib\adler32.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_compress.cod /Fo<OUT>\obj\ImageLib_zlib_compress.obj <SRC>\ImageLib\zlib\compress.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_crc32.cod /Fo<OUT>\obj\ImageLib_zlib_crc32.obj <SRC>\ImageLib\zlib\crc32.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_deflate.cod /Fo<OUT>\obj\ImageLib_zlib_deflate.obj <SRC>\ImageLib\zlib\deflate.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_gzio.cod /Fo<OUT>\obj\ImageLib_zlib_gzio.obj <SRC>\ImageLib\zlib\gzio.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_infblock.cod /Fo<OUT>\obj\ImageLib_zlib_infblock.obj <SRC>\ImageLib\zlib\infblock.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_infcodes.cod /Fo<OUT>\obj\ImageLib_zlib_infcodes.obj <SRC>\ImageLib\zlib\infcodes.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_inffast.cod /Fo<OUT>\obj\ImageLib_zlib_inffast.obj <SRC>\ImageLib\zlib\inffast.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_inflate.cod /Fo<OUT>\obj\ImageLib_zlib_inflate.obj <SRC>\ImageLib\zlib\inflate.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_inftrees.cod /Fo<OUT>\obj\ImageLib_zlib_inftrees.obj <SRC>\ImageLib\zlib\inftrees.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_infutil.cod /Fo<OUT>\obj\ImageLib_zlib_infutil.obj <SRC>\ImageLib\zlib\infutil.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_trees.cod /Fo<OUT>\obj\ImageLib_zlib_trees.obj <SRC>\ImageLib\zlib\trees.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_uncompr.cod /Fo<OUT>\obj\ImageLib_zlib_uncompr.obj <SRC>\ImageLib\zlib\uncompr.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\ImageLib_zlib_zutil.cod /Fo<OUT>\obj\ImageLib_zlib_zutil.obj <SRC>\ImageLib\zlib\zutil.c
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Board.cod /Fo<OUT>\obj\Lawn_Board.obj <SRC>\Lawn\Board.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Challenge.cod /Fo<OUT>\obj\Lawn_Challenge.obj <SRC>\Lawn\Challenge.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Coin.cod /Fo<OUT>\obj\Lawn_Coin.obj <SRC>\Lawn\Coin.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_CursorObject.cod /Fo<OUT>\obj\Lawn_CursorObject.obj <SRC>\Lawn\CursorObject.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_CursorPreview.cod /Fo<OUT>\obj\Lawn_CursorPreview.obj <SRC>\Lawn\CursorPreview.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_CutScene.cod /Fo<OUT>\obj\Lawn_CutScene.obj <SRC>\Lawn\CutScene.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_GameObject.cod /Fo<OUT>\obj\Lawn_GameObject.obj <SRC>\Lawn\GameObject.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_GridItem.cod /Fo<OUT>\obj\Lawn_GridItem.obj <SRC>\Lawn\GridItem.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_LawnCommon.cod /Fo<OUT>\obj\Lawn_LawnCommon.obj <SRC>\Lawn\LawnCommon.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_LawnMower.cod /Fo<OUT>\obj\Lawn_LawnMower.obj <SRC>\Lawn\LawnMower.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_MessageWidget.cod /Fo<OUT>\obj\Lawn_MessageWidget.obj <SRC>\Lawn\MessageWidget.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Plant.cod /Fo<OUT>\obj\Lawn_Plant.obj <SRC>\Lawn\Plant.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Projectile.cod /Fo<OUT>\obj\Lawn_Projectile.obj <SRC>\Lawn\Projectile.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_SeedPacket.cod /Fo<OUT>\obj\Lawn_SeedPacket.obj <SRC>\Lawn\SeedPacket.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_DataReader.cod /Fo<OUT>\obj\Lawn_System_DataReader.obj <SRC>\Lawn\System\DataReader.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_DataSync.cod /Fo<OUT>\obj\Lawn_System_DataSync.obj <SRC>\Lawn\System\DataSync.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_DataWriter.cod /Fo<OUT>\obj\Lawn_System_DataWriter.obj <SRC>\Lawn\System\DataWriter.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_Music.cod /Fo<OUT>\obj\Lawn_System_Music.obj <SRC>\Lawn\System\Music.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_PlayerInfo.cod /Fo<OUT>\obj\Lawn_System_PlayerInfo.obj <SRC>\Lawn\System\PlayerInfo.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_PoolEffect.cod /Fo<OUT>\obj\Lawn_System_PoolEffect.obj <SRC>\Lawn\System\PoolEffect.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /Ob1 /GR /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fd<OUT>\obj\Lawn_System_PopDRMComm.pdb /Fa<OUT>\cod\Lawn_System_PopDRMComm.cod /Fo<OUT>\obj\Lawn_System_PopDRMComm.obj <SRC>\Lawn\System\PopDRMComm.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_ProfileMgr.cod /Fo<OUT>\obj\Lawn_System_ProfileMgr.obj <SRC>\Lawn\System\ProfileMgr.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_ReanimationLawn.cod /Fo<OUT>\obj\Lawn_System_ReanimationLawn.obj <SRC>\Lawn\System\ReanimationLawn.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_SaveGame.cod /Fo<OUT>\obj\Lawn_System_SaveGame.obj <SRC>\Lawn\System\SaveGame.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_System_TypingCheck.cod /Fo<OUT>\obj\Lawn_System_TypingCheck.obj <SRC>\Lawn\System\TypingCheck.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_ToolTipWidget.cod /Fo<OUT>\obj\Lawn_ToolTipWidget.obj <SRC>\Lawn\ToolTipWidget.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_AlmanacDialog.cod /Fo<OUT>\obj\Lawn_Widget_AlmanacDialog.obj <SRC>\Lawn\Widget\AlmanacDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_AwardScreen.cod /Fo<OUT>\obj\Lawn_Widget_AwardScreen.obj <SRC>\Lawn\Widget\AwardScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_ChallengeScreen.cod /Fo<OUT>\obj\Lawn_Widget_ChallengeScreen.obj <SRC>\Lawn\Widget\ChallengeScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_CheatDialog.cod /Fo<OUT>\obj\Lawn_Widget_CheatDialog.obj <SRC>\Lawn\Widget\CheatDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_ContinueDialog.cod /Fo<OUT>\obj\Lawn_Widget_ContinueDialog.obj <SRC>\Lawn\Widget\ContinueDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_CreditScreen.cod /Fo<OUT>\obj\Lawn_Widget_CreditScreen.obj <SRC>\Lawn\Widget\CreditScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_GameButton.cod /Fo<OUT>\obj\Lawn_Widget_GameButton.obj <SRC>\Lawn\Widget\GameButton.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_GameSelector.cod /Fo<OUT>\obj\Lawn_Widget_GameSelector.obj <SRC>\Lawn\Widget\GameSelector.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_LawnDialog.cod /Fo<OUT>\obj\Lawn_Widget_LawnDialog.obj <SRC>\Lawn\Widget\LawnDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_NewOptionsDialog.cod /Fo<OUT>\obj\Lawn_Widget_NewOptionsDialog.obj <SRC>\Lawn\Widget\NewOptionsDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_NewUserDialog.cod /Fo<OUT>\obj\Lawn_Widget_NewUserDialog.obj <SRC>\Lawn\Widget\NewUserDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_SeedChooserScreen.cod /Fo<OUT>\obj\Lawn_Widget_SeedChooserScreen.obj <SRC>\Lawn\Widget\SeedChooserScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_StoreScreen.cod /Fo<OUT>\obj\Lawn_Widget_StoreScreen.obj <SRC>\Lawn\Widget\StoreScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_TitleScreen.cod /Fo<OUT>\obj\Lawn_Widget_TitleScreen.obj <SRC>\Lawn\Widget\TitleScreen.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Widget_UserDialog.cod /Fo<OUT>\obj\Lawn_Widget_UserDialog.obj <SRC>\Lawn\Widget\UserDialog.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_ZenGarden.cod /Fo<OUT>\obj\Lawn_ZenGarden.obj <SRC>\Lawn\ZenGarden.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Lawn_Zombie.cod /Fo<OUT>\obj\Lawn_Zombie.obj <SRC>\Lawn\Zombie.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\LawnApp.cod /Fo<OUT>\obj\LawnApp.obj <SRC>\LawnApp.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\PakLib_PakInterface.cod /Fo<OUT>\obj\PakLib_PakInterface.obj <SRC>\PakLib\PakInterface.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fd<OUT>\obj\Resources.pdb /Fa<OUT>\cod\Resources.cod /Fo<OUT>\obj\Resources.obj <SRC>\Resources.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Attachment.cod /Fo<OUT>\obj\Sexy.TodLib_Attachment.obj <SRC>\Sexy.TodLib\Attachment.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Definition.cod /Fo<OUT>\obj\Sexy.TodLib_Definition.obj <SRC>\Sexy.TodLib\Definition.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_EffectSystem.cod /Fo<OUT>\obj\Sexy.TodLib_EffectSystem.obj <SRC>\Sexy.TodLib\EffectSystem.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_FilterEffect.cod /Fo<OUT>\obj\Sexy.TodLib_FilterEffect.obj <SRC>\Sexy.TodLib\FilterEffect.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_ReanimAtlas.cod /Fo<OUT>\obj\Sexy.TodLib_ReanimAtlas.obj <SRC>\Sexy.TodLib\ReanimAtlas.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Reanimator.cod /Fo<OUT>\obj\Sexy.TodLib_Reanimator.obj <SRC>\Sexy.TodLib\Reanimator.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Tod_SWTri.cod /Fo<OUT>\obj\Sexy.TodLib_Tod_SWTri.obj <SRC>\Sexy.TodLib\Tod_SWTri.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodCommon.cod /Fo<OUT>\obj\Sexy.TodLib_TodCommon.obj <SRC>\Sexy.TodLib\TodCommon.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodDebug.cod /Fo<OUT>\obj\Sexy.TodLib_TodDebug.obj <SRC>\Sexy.TodLib\TodDebug.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodFoley.cod /Fo<OUT>\obj\Sexy.TodLib_TodFoley.obj <SRC>\Sexy.TodLib\TodFoley.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodList.cod /Fo<OUT>\obj\Sexy.TodLib_TodList.obj <SRC>\Sexy.TodLib\TodList.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodParticle.cod /Fo<OUT>\obj\Sexy.TodLib_TodParticle.obj <SRC>\Sexy.TodLib\TodParticle.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_TodStringFile.cod /Fo<OUT>\obj\Sexy.TodLib_TodStringFile.obj <SRC>\Sexy.TodLib\TodStringFile.cpp
+compile /nologo /c /O2 /GL /MT /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /Zi /FAsc /GS- /GR- /D_CRT_SECURE_NO_DEPRECATE /D_VC80_UPGRADE=0x0700 /D_MBCS /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /YuPrecompile.h /Fp<OUT>\obj\PlantsVsZombies.pch /Fd<OUT>\obj\vc80_game.pdb /Fa<OUT>\cod\Sexy.TodLib_Trail.cod /Fo<OUT>\obj\Sexy.TodLib_Trail.obj <SRC>\Sexy.TodLib\Trail.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_Buffer.cod /Fo<OUT>\obj\SexyAppFramework_Buffer.obj <SRC>\SexyAppFramework\Buffer.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_CryptBuild.cod /Fo<OUT>\obj\SexyAppFramework_CryptBuild.obj <SRC>\SexyAppFramework\CryptBuild.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_GraphicsBuild.cod /Fo<OUT>\obj\SexyAppFramework_GraphicsBuild.obj <SRC>\SexyAppFramework\GraphicsBuild.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_MiscBuildBase.cod /Fo<OUT>\obj\SexyAppFramework_MiscBuildBase.obj <SRC>\SexyAppFramework\MiscBuildBase.cpp
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_bitwise.cod /Fo<OUT>\obj\SexyAppFramework_ogg_bitwise.obj <SRC>\SexyAppFramework\ogg\bitwise.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_block.cod /Fo<OUT>\obj\SexyAppFramework_ogg_block.obj <SRC>\SexyAppFramework\ogg\block.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_codebook.cod /Fo<OUT>\obj\SexyAppFramework_ogg_codebook.obj <SRC>\SexyAppFramework\ogg\codebook.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_floor0.cod /Fo<OUT>\obj\SexyAppFramework_ogg_floor0.obj <SRC>\SexyAppFramework\ogg\floor0.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_floor1.cod /Fo<OUT>\obj\SexyAppFramework_ogg_floor1.obj <SRC>\SexyAppFramework\ogg\floor1.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_framing.cod /Fo<OUT>\obj\SexyAppFramework_ogg_framing.obj <SRC>\SexyAppFramework\ogg\framing.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_info.cod /Fo<OUT>\obj\SexyAppFramework_ogg_info.obj <SRC>\SexyAppFramework\ogg\info.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_mapping0.cod /Fo<OUT>\obj\SexyAppFramework_ogg_mapping0.obj <SRC>\SexyAppFramework\ogg\mapping0.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_mdct.cod /Fo<OUT>\obj\SexyAppFramework_ogg_mdct.obj <SRC>\SexyAppFramework\ogg\mdct.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_registry.cod /Fo<OUT>\obj\SexyAppFramework_ogg_registry.obj <SRC>\SexyAppFramework\ogg\registry.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_res012.cod /Fo<OUT>\obj\SexyAppFramework_ogg_res012.obj <SRC>\SexyAppFramework\ogg\res012.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_sharedbook.cod /Fo<OUT>\obj\SexyAppFramework_ogg_sharedbook.obj <SRC>\SexyAppFramework\ogg\sharedbook.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_synthesis.cod /Fo<OUT>\obj\SexyAppFramework_ogg_synthesis.obj <SRC>\SexyAppFramework\ogg\synthesis.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_vorbisfile.cod /Fo<OUT>\obj\SexyAppFramework_ogg_vorbisfile.obj <SRC>\SexyAppFramework\ogg\vorbisfile.c
+compile /nologo /c /O2 /GL /MT /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_ogg_window.cod /Fo<OUT>\obj\SexyAppFramework_ogg_window.obj <SRC>\SexyAppFramework\ogg\window.c
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_SexyApp.cod /Fo<OUT>\obj\SexyAppFramework_SexyApp.obj <SRC>\SexyAppFramework\SexyApp.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_SexyAppBase.cod /Fo<OUT>\obj\SexyAppFramework_SexyAppBase.obj <SRC>\SexyAppFramework\SexyAppBase.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_SoundBuild.cod /Fo<OUT>\obj\SexyAppFramework_SoundBuild.obj <SRC>\SexyAppFramework\SoundBuild.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_SWTri.cod /Fo<OUT>\obj\SexyAppFramework_SWTri.obj <SRC>\SexyAppFramework\SWTri.cpp
+compile /nologo /c /O2 /GL /MT /GR /EHsc /GF /Gy /W3 /wd4996 /wd4482 /wd4244 /FAsc /Ob1 /DWIN32 /DNDEBUG /D_WINDOWS /D_VISUALC_ /D_JPEGLIB_ /DTOD1051_NOINLINE=__declspec(noinline) /I<SRC> /I<SRC>\SexyAppFramework /Fa<OUT>\cod\SexyAppFramework_WidgetBuildBase.cod /Fo<OUT>\obj\SexyAppFramework_WidgetBuildBase.obj <SRC>\SexyAppFramework\WidgetBuildBase.cpp
+library /NOLOGO
+library /LTCG
+library /OUT:<OUT>\sexyappframework.lib
+library <OUT>\obj\SexyAppFramework_WidgetBuildBase.obj
+library <OUT>\obj\SexyAppFramework_SexyAppBase.obj
+library <OUT>\obj\SexyAppFramework_GraphicsBuild.obj
+library <OUT>\obj\SexyAppFramework_MiscBuildBase.obj
+library <OUT>\obj\SexyAppFramework_SoundBuild.obj
+library <OUT>\obj\ImageLib_ImageLib.obj
+library <OUT>\obj\ImageLib_zlib_crc32.obj
+library <OUT>\obj\ImageLib_zlib_uncompr.obj
+library <OUT>\obj\SexyAppFramework_SexyApp.obj
+library <OUT>\obj\Lawn_System_PopDRMComm.obj
+library <OUT>\obj\SexyAppFramework_Buffer.obj
+library <OUT>\obj\SexyAppFramework_SWTri.obj
+library <OUT>\obj\PakLib_PakInterface.obj
+library <OUT>\obj\SexyAppFramework_CryptBuild.obj
+library <OUT>\obj\ImageLib_jpeg_cdjpeg.obj
+library <OUT>\obj\ImageLib_jpeg_jcapimin.obj
+library <OUT>\obj\ImageLib_jpeg_jcapistd.obj
+library <OUT>\obj\ImageLib_jpeg_jccoefct.obj
+library <OUT>\obj\ImageLib_jpeg_jccolor.obj
+library <OUT>\obj\ImageLib_jpeg_jcdctmgr.obj
+library <OUT>\obj\ImageLib_jpeg_jchuff.obj
+library <OUT>\obj\ImageLib_jpeg_jcinit.obj
+library <OUT>\obj\ImageLib_jpeg_jcmainct.obj
+library <OUT>\obj\ImageLib_jpeg_jcmarker.obj
+library <OUT>\obj\ImageLib_jpeg_jcmaster.obj
+library <OUT>\obj\ImageLib_jpeg_jcomapi.obj
+library <OUT>\obj\ImageLib_jpeg_jcparam.obj
+library <OUT>\obj\ImageLib_jpeg_jcphuff.obj
+library <OUT>\obj\ImageLib_jpeg_jcprepct.obj
+library <OUT>\obj\ImageLib_jpeg_jcsample.obj
+library <OUT>\obj\ImageLib_jpeg_jctrans.obj
+library <OUT>\obj\ImageLib_jpeg_jdapimin.obj
+library <OUT>\obj\ImageLib_jpeg_jdapistd.obj
+library <OUT>\obj\ImageLib_jpeg_jdatadst.obj
+library <OUT>\obj\ImageLib_jpeg_jdatasrc.obj
+library <OUT>\obj\ImageLib_jpeg_jdcoefct.obj
+library <OUT>\obj\ImageLib_jpeg_jdcolor.obj
+library <OUT>\obj\ImageLib_jpeg_jddctmgr.obj
+library <OUT>\obj\ImageLib_jpeg_jdhuff.obj
+library <OUT>\obj\ImageLib_jpeg_jdinput.obj
+library <OUT>\obj\ImageLib_jpeg_jdmainct.obj
+library <OUT>\obj\ImageLib_jpeg_jdmarker.obj
+library <OUT>\obj\ImageLib_jpeg_jdmaster.obj
+library <OUT>\obj\ImageLib_jpeg_jdmerge.obj
+library <OUT>\obj\ImageLib_jpeg_jdphuff.obj
+library <OUT>\obj\ImageLib_jpeg_jdpostct.obj
+library <OUT>\obj\ImageLib_jpeg_jdsample.obj
+library <OUT>\obj\ImageLib_jpeg_jdtrans.obj
+library <OUT>\obj\ImageLib_jpeg_jerror.obj
+library <OUT>\obj\ImageLib_jpeg_jfdctflt.obj
+library <OUT>\obj\ImageLib_jpeg_jfdctfst.obj
+library <OUT>\obj\ImageLib_jpeg_jfdctint.obj
+library <OUT>\obj\ImageLib_jpeg_jidctflt.obj
+library <OUT>\obj\ImageLib_jpeg_jidctfst.obj
+library <OUT>\obj\ImageLib_jpeg_jidctint.obj
+library <OUT>\obj\ImageLib_jpeg_jidctred.obj
+library <OUT>\obj\ImageLib_jpeg_jmemmgr.obj
+library <OUT>\obj\ImageLib_jpeg_jmemnobs.obj
+library <OUT>\obj\ImageLib_jpeg_jquant1.obj
+library <OUT>\obj\ImageLib_jpeg_jquant2.obj
+library <OUT>\obj\ImageLib_jpeg_jutils.obj
+library <OUT>\obj\ImageLib_jpeg_rdbmp.obj
+library <OUT>\obj\ImageLib_jpeg_rdcolmap.obj
+library <OUT>\obj\ImageLib_jpeg_rdgif.obj
+library <OUT>\obj\ImageLib_jpeg_rdppm.obj
+library <OUT>\obj\ImageLib_jpeg_rdrle.obj
+library <OUT>\obj\ImageLib_jpeg_rdswitch.obj
+library <OUT>\obj\ImageLib_jpeg_rdtarga.obj
+library <OUT>\obj\ImageLib_jpeg_transupp.obj
+library <OUT>\obj\ImageLib_jpeg_wrbmp.obj
+library <OUT>\obj\ImageLib_jpeg_wrgif.obj
+library <OUT>\obj\ImageLib_jpeg_wrppm.obj
+library <OUT>\obj\ImageLib_jpeg_wrrle.obj
+library <OUT>\obj\ImageLib_jpeg_wrtarga.obj
+library <OUT>\obj\ImageLib_png_png.obj
+library <OUT>\obj\ImageLib_png_pngerror.obj
+library <OUT>\obj\ImageLib_png_pngget.obj
+library <OUT>\obj\ImageLib_png_pngmem.obj
+library <OUT>\obj\ImageLib_png_pngpread.obj
+library <OUT>\obj\ImageLib_png_pngread.obj
+library <OUT>\obj\ImageLib_png_pngrio.obj
+library <OUT>\obj\ImageLib_png_pngrtran.obj
+library <OUT>\obj\ImageLib_png_pngrutil.obj
+library <OUT>\obj\ImageLib_png_pngset.obj
+library <OUT>\obj\ImageLib_png_pngtrans.obj
+library <OUT>\obj\ImageLib_png_pngvcrd.obj
+library <OUT>\obj\ImageLib_png_pngwio.obj
+library <OUT>\obj\ImageLib_png_pngwrite.obj
+library <OUT>\obj\ImageLib_png_pngwtran.obj
+library <OUT>\obj\ImageLib_png_pngwutil.obj
+library <OUT>\obj\ImageLib_zlib_adler32.obj
+library <OUT>\obj\ImageLib_zlib_compress.obj
+library <OUT>\obj\ImageLib_zlib_deflate.obj
+library <OUT>\obj\ImageLib_zlib_gzio.obj
+library <OUT>\obj\ImageLib_zlib_infblock.obj
+library <OUT>\obj\ImageLib_zlib_infcodes.obj
+library <OUT>\obj\ImageLib_zlib_inffast.obj
+library <OUT>\obj\ImageLib_zlib_inflate.obj
+library <OUT>\obj\ImageLib_zlib_inftrees.obj
+library <OUT>\obj\ImageLib_zlib_infutil.obj
+library <OUT>\obj\ImageLib_zlib_trees.obj
+library <OUT>\obj\ImageLib_zlib_zutil.obj
+library <OUT>\obj\SexyAppFramework_ogg_bitwise.obj
+library <OUT>\obj\SexyAppFramework_ogg_block.obj
+library <OUT>\obj\SexyAppFramework_ogg_codebook.obj
+library <OUT>\obj\SexyAppFramework_ogg_floor0.obj
+library <OUT>\obj\SexyAppFramework_ogg_floor1.obj
+library <OUT>\obj\SexyAppFramework_ogg_framing.obj
+library <OUT>\obj\SexyAppFramework_ogg_info.obj
+library <OUT>\obj\SexyAppFramework_ogg_mapping0.obj
+library <OUT>\obj\SexyAppFramework_ogg_mdct.obj
+library <OUT>\obj\SexyAppFramework_ogg_registry.obj
+library <OUT>\obj\SexyAppFramework_ogg_res012.obj
+library <OUT>\obj\SexyAppFramework_ogg_sharedbook.obj
+library <OUT>\obj\SexyAppFramework_ogg_synthesis.obj
+library <OUT>\obj\SexyAppFramework_ogg_vorbisfile.obj
+library <OUT>\obj\SexyAppFramework_ogg_window.obj
+set-for-resource INCLUDE=<VC8>\VC\include;<VC8>\VC\PlatformSDK\Include;<SRC>\dx8sdk\include;<SRC>\Sexy.TodLib;<VC8>\VC\atlmfc\include
+resource /l 0x409 /dNDEBUG /i <SRC>\SexyAppFramework /fo<OUT>\LawnProject.res <SRC>\SexyAppFramework\LawnProject.rc
+link-baseline /NOLOGO
+link-baseline /SUBSYSTEM:WINDOWS
+link-baseline /MACHINE:X86
+link-baseline /OUT:<OUT>\PlantsVsZombies.exe
+link-baseline /PDB:<OUT>\PlantsVsZombies.pdb
+link-baseline /MAP:<OUT>\PlantsVsZombies.map
+link-baseline /LTCG
+link-baseline /OPT:REF
+link-baseline /DEBUG
+link-baseline /FIXED:NO
+link-baseline /PDBALTPATH:c:\Popcap\Lawn\releasefinal\PlantsVsZombies.pdb
+link-baseline <OUT>\obj\Lawn_Widget_AlmanacDialog.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Attachment.obj
+link-baseline <OUT>\obj\Lawn_Widget_AwardScreen.obj
+link-baseline <OUT>\obj\Lawn_Board.obj
+link-baseline <OUT>\obj\Lawn_Challenge.obj
+link-baseline <OUT>\obj\Lawn_Widget_ChallengeScreen.obj
+link-baseline <OUT>\obj\Lawn_Widget_CheatDialog.obj
+link-baseline <OUT>\obj\Lawn_Coin.obj
+link-baseline <OUT>\obj\Lawn_Widget_ContinueDialog.obj
+link-baseline <OUT>\obj\Lawn_Widget_CreditScreen.obj
+link-baseline <OUT>\obj\Lawn_CursorObject.obj
+link-baseline <OUT>\obj\Lawn_CursorPreview.obj
+link-baseline <OUT>\obj\Lawn_CutScene.obj
+link-baseline <OUT>\obj\Lawn_System_DataReader.obj
+link-baseline <OUT>\obj\Lawn_System_DataSync.obj
+link-baseline <OUT>\obj\Lawn_System_DataWriter.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Definition.obj
+link-baseline <OUT>\obj\Sexy.TodLib_EffectSystem.obj
+link-baseline <OUT>\obj\Sexy.TodLib_FilterEffect.obj
+link-baseline <OUT>\obj\Lawn_Widget_GameButton.obj
+link-baseline <OUT>\obj\Lawn_GameObject.obj
+link-baseline <OUT>\obj\Lawn_Widget_GameSelector.obj
+link-baseline <OUT>\obj\Lawn_GridItem.obj
+link-baseline <OUT>\obj\LawnApp.obj
+link-baseline <OUT>\obj\Lawn_LawnCommon.obj
+link-baseline <OUT>\obj\Lawn_Widget_LawnDialog.obj
+link-baseline <OUT>\obj\Lawn_LawnMower.obj
+link-baseline <OUT>\obj\Lawn_MessageWidget.obj
+link-baseline <OUT>\obj\Lawn_System_Music.obj
+link-baseline <OUT>\obj\Lawn_Widget_NewOptionsDialog.obj
+link-baseline <OUT>\obj\Lawn_Widget_NewUserDialog.obj
+link-baseline <OUT>\obj\Lawn_Plant.obj
+link-baseline <OUT>\obj\Lawn_System_PlayerInfo.obj
+link-baseline <OUT>\obj\Lawn_System_PoolEffect.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Precompile.obj
+link-baseline <OUT>\obj\Lawn_System_ProfileMgr.obj
+link-baseline <OUT>\obj\Lawn_Projectile.obj
+link-baseline <OUT>\obj\Lawn_System_ReanimationLawn.obj
+link-baseline <OUT>\obj\Sexy.TodLib_ReanimAtlas.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Reanimator.obj
+link-baseline <OUT>\obj\Resources.obj
+link-baseline <OUT>\obj\Lawn_System_SaveGame.obj
+link-baseline <OUT>\obj\Lawn_Widget_SeedChooserScreen.obj
+link-baseline <OUT>\obj\Lawn_SeedPacket.obj
+link-baseline <OUT>\obj\Lawn_Widget_StoreScreen.obj
+link-baseline <OUT>\obj\Lawn_Widget_TitleScreen.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Tod_SWTri.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodCommon.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodDebug.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodFoley.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodList.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodParticle.obj
+link-baseline <OUT>\obj\Sexy.TodLib_TodStringFile.obj
+link-baseline <OUT>\obj\Lawn_ToolTipWidget.obj
+link-baseline <OUT>\obj\Sexy.TodLib_Trail.obj
+link-baseline <OUT>\obj\Lawn_System_TypingCheck.obj
+link-baseline <OUT>\obj\Lawn_Widget_UserDialog.obj
+link-baseline <OUT>\obj\Lawn_ZenGarden.obj
+link-baseline <OUT>\obj\Lawn_Zombie.obj
+link-baseline <OUT>\LawnProject.res
+link-baseline winmm.lib
+link-baseline wsock32.lib
+link-baseline kernel32.lib
+link-baseline user32.lib
+link-baseline gdi32.lib
+link-baseline winspool.lib
+link-baseline comdlg32.lib
+link-baseline advapi32.lib
+link-baseline shell32.lib
+link-baseline ole32.lib
+link-baseline oleaut32.lib
+link-baseline uuid.lib
+link-baseline odbc32.lib
+link-baseline odbccp32.lib
+link-baseline <OUT>\sexyappframework.lib
+link-baseline wininet.lib
+link-product /NOLOGO
+link-product /SUBSYSTEM:WINDOWS
+link-product /MACHINE:X86
+link-product /OUT:<OUT>\final\PlantsVsZombies.exe
+link-product /PDB:<OUT>\final\PlantsVsZombies.pdb
+link-product /MAP:<OUT>\final\PlantsVsZombies.map
+link-product /LTCG
+link-product /OPT:REF
+link-product /DEBUG
+link-product /PDBALTPATH:c:\Popcap\Lawn\releasefinal\PlantsVsZombies.pdb
+link-product <OUT>\obj\Lawn_Widget_AlmanacDialog.obj
+link-product <OUT>\obj\Sexy.TodLib_Attachment.obj
+link-product <OUT>\obj\Lawn_Widget_AwardScreen.obj
+link-product <OUT>\obj\Lawn_Board.obj
+link-product <OUT>\obj\Lawn_Challenge.obj
+link-product <OUT>\obj\Lawn_Widget_ChallengeScreen.obj
+link-product <OUT>\obj\Lawn_Widget_CheatDialog.obj
+link-product <OUT>\obj\Lawn_Coin.obj
+link-product <OUT>\obj\Lawn_Widget_ContinueDialog.obj
+link-product <OUT>\obj\Lawn_Widget_CreditScreen.obj
+link-product <OUT>\obj\Lawn_CursorObject.obj
+link-product <OUT>\obj\Lawn_CursorPreview.obj
+link-product <OUT>\obj\Lawn_CutScene.obj
+link-product <OUT>\obj\Lawn_System_DataReader.obj
+link-product <OUT>\obj\Lawn_System_DataSync.obj
+link-product <OUT>\obj\Lawn_System_DataWriter.obj
+link-product <OUT>\obj\Sexy.TodLib_Definition.obj
+link-product <OUT>\obj\Sexy.TodLib_EffectSystem.obj
+link-product <OUT>\obj\Sexy.TodLib_FilterEffect.obj
+link-product <OUT>\obj\Lawn_Widget_GameButton.obj
+link-product <OUT>\obj\Lawn_GameObject.obj
+link-product <OUT>\obj\Lawn_Widget_GameSelector.obj
+link-product <OUT>\obj\Lawn_GridItem.obj
+link-product <OUT>\obj\LawnApp.obj
+link-product <OUT>\obj\Lawn_LawnCommon.obj
+link-product <OUT>\obj\Lawn_Widget_LawnDialog.obj
+link-product <OUT>\obj\Lawn_LawnMower.obj
+link-product <OUT>\obj\Lawn_MessageWidget.obj
+link-product <OUT>\obj\Lawn_System_Music.obj
+link-product <OUT>\obj\Lawn_Widget_NewOptionsDialog.obj
+link-product <OUT>\obj\Lawn_Widget_NewUserDialog.obj
+link-product <OUT>\obj\Lawn_Plant.obj
+link-product <OUT>\obj\Lawn_System_PlayerInfo.obj
+link-product <OUT>\obj\Lawn_System_PoolEffect.obj
+link-product <OUT>\obj\Sexy.TodLib_Precompile.obj
+link-product <OUT>\obj\Lawn_System_ProfileMgr.obj
+link-product <OUT>\obj\Lawn_Projectile.obj
+link-product <OUT>\obj\Lawn_System_ReanimationLawn.obj
+link-product <OUT>\obj\Sexy.TodLib_ReanimAtlas.obj
+link-product <OUT>\obj\Sexy.TodLib_Reanimator.obj
+link-product <OUT>\obj\Resources.obj
+link-product <OUT>\obj\Lawn_System_SaveGame.obj
+link-product <OUT>\obj\Lawn_Widget_SeedChooserScreen.obj
+link-product <OUT>\obj\Lawn_SeedPacket.obj
+link-product <OUT>\obj\Lawn_Widget_StoreScreen.obj
+link-product <OUT>\obj\Lawn_Widget_TitleScreen.obj
+link-product <OUT>\obj\Sexy.TodLib_Tod_SWTri.obj
+link-product <OUT>\obj\Sexy.TodLib_TodCommon.obj
+link-product <OUT>\obj\Sexy.TodLib_TodDebug.obj
+link-product <OUT>\obj\Sexy.TodLib_TodFoley.obj
+link-product <OUT>\obj\Sexy.TodLib_TodList.obj
+link-product <OUT>\obj\Sexy.TodLib_TodParticle.obj
+link-product <OUT>\obj\Sexy.TodLib_TodStringFile.obj
+link-product <OUT>\obj\Lawn_ToolTipWidget.obj
+link-product <OUT>\obj\Sexy.TodLib_Trail.obj
+link-product <OUT>\obj\Lawn_System_TypingCheck.obj
+link-product <OUT>\obj\Lawn_Widget_UserDialog.obj
+link-product <OUT>\obj\Lawn_ZenGarden.obj
+link-product <OUT>\obj\Lawn_Zombie.obj
+link-product <OUT>\LawnProject.res
+link-product winmm.lib
+link-product wsock32.lib
+link-product kernel32.lib
+link-product user32.lib
+link-product gdi32.lib
+link-product winspool.lib
+link-product comdlg32.lib
+link-product advapi32.lib
+link-product shell32.lib
+link-product ole32.lib
+link-product oleaut32.lib
+link-product uuid.lib
+link-product odbc32.lib
+link-product odbccp32.lib
+link-product <OUT>\sexyappframework.lib
+link-product wininet.lib

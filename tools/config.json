@@ -1,0 +1,29 @@
+{
+  "original_dir": "original",
+  "original_exe": "original/popcapgame1.exe",
+
+  "src": "ML4/src",
+
+  "baseline": "r464",
+  "product": "r464-regular",
+  "product_exe": "ML4/product/PlantsVsZombies.exe",
+  "trial_exe": "ML7/product/PlantsVsZombies.exe",
+
+  "base_exe": "data/r464/PlantsVsZombies.exe",
+  "base_map": "data/r464/PlantsVsZombies.map",
+  "base_listings": "data/r464/cod.zip",
+  "annotations": "data/r464/fcmp.tsv",
+  "first_pairs": "data/r464/fpair.tsv",
+  "pairs": "data/r464/fpair_extended.tsv",
+  "ml5_data": "data/r464/ml5", "forms": "data/r464/ml5/forms.tsv",
+ 
+  "ml5_figures": "research/ml5-baseline-r464.tsv",
+  "link_figures": "research/ml5-link-r464.tsv",
+
+  "static_data": "data/references",
+
+  "vc8": "toolchain/vc8sp1",
+  "llvm_bin": "toolchain/llvm15",
+
+  "work": "work"
+}

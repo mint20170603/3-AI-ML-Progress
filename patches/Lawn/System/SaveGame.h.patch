@@ -1,0 +1,32 @@
+diff --git a/Lawn/System/SaveGame.h b/Lawn/System/SaveGame.h
+index 6a1f3b3ecf7378756ef69e3e956898ede7189836..0a25a11e275a7d7141ecd24cdb82b0d85b538783 100644
+--- a/Lawn/System/SaveGame.h
++++ b/Lawn/System/SaveGame.h
+@@ -8,6 +8,7 @@
+ class Board;
+ class Trail;
+ enum GameMode;
++enum ParticleEmitterID;
+ class Reanimation;
+ class TodParticleSystem;
+ class TodParticleEmitter;
+@@ -45,14 +46,14 @@ public:
+     void            SyncImage(Image*& theImage);
+ };
+ 
+-void                SyncDataIDList(TodList<unsigned int>* theDataIDList, SaveGameContext& theContext, TodAllocator* theAllocator);
++void                SyncDataIDList(TodList<unsigned int>& theDataIDList, SaveGameContext& theContext, TodAllocator* theAllocator);
+ void                SyncParticleEmitter(TodParticleSystem* theParticleSystem, TodParticleEmitter* theParticleEmitter, SaveGameContext& theContext);
+ void                SyncParticleSystem(Board* theBoard, TodParticleSystem* theParticleSystem, SaveGameContext& theContext);
+ void                SyncReanimation(Board* theBoard, Reanimation* theReanimation, SaveGameContext& theContext);
+ void                SyncTrail(Board* theBoard, Trail* theTrail, SaveGameContext& theContext);
+-void                SyncBoard(SaveGameContext& theContext, Board* theBoard);
+-void				FixBoardAfterLoad(Board* theBoard);
+-bool				LawnLoadGame(Board* theBoard, const std::string& theFilePath);
+-bool				LawnSaveGame(Board* theBoard, const std::string& theFilePath);
++void                SyncBoard(SaveGameContext& theContext, Board* mBoard);
++void				FixBoardAfterLoad(Board* mBoard);
++bool				LawnLoadGame(Board* mBoard, const std::string& theFilePath);
++bool				LawnSaveGame(Board* mBoard, const std::string& theFilePath);
+ 
+ #endif

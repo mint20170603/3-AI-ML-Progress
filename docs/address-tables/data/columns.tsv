@@ -1,0 +1,164 @@
+file	column	word	english
+functions.tsv	编号		Number of the row, F0001 to F6231, in the order of the original's addresses
+functions.tsv	1051地址		Start of the function in the original, and also in ML7 and ML9
+functions.tsv	ML4地址		Start in the ML4 build
+functions.tsv	ML3地址		Start in the ML3 build
+functions.tsv	ML1地址		Start in the ML1 build, - if the function is not there
+functions.tsv	大小		Length of the main part in the original, in bytes
+functions.tsv	ML1大小		Length of the main part in the ML1 build, in bytes, - if the function is not there
+functions.tsv	分组		Group
+functions.tsv	分组	01-游戏主体	Main part of the game
+functions.tsv	分组	02-游戏系统	Game system, such as saves, music and effects of the pool
+functions.tsv	分组	03-游戏界面	Screens and dialogs
+functions.tsv	分组	04-TodLib	TodLib, such as animations, particles and resources
+functions.tsv	分组	05-框架	SexyAppFramework
+functions.tsv	分组	06-图像库	Image library
+functions.tsv	分组	07-声音库	Sound library
+functions.tsv	分组	08-PakLib	PakLib, the reader of main.pak
+functions.tsv	分组	09-标准模板库	C++ standard library, templates
+functions.tsv	分组	10-C++标准库	C++ standard library, compiled part
+functions.tsv	分组	11-C运行库	C runtime library
+functions.tsv	目标文件		Object file that the function comes from
+functions.tsv	源码文件		Source file. vc/ stands for the headers of Visual C++ 2005 SP1
+functions.tsv	源码行		Line in this file, 0 if the compiler made the function by itself
+functions.tsv	函数		Name
+functions.tsv	声明		Name with the parameters as the machine code takes them, see README.md
+functions.tsv	返回值		Return value and where it is
+functions.tsv	改变的寄存器		Registers that the function may change
+functions.tsv	不返回		Does the function never return?
+functions.tsv	不返回	是	Yes
+functions.tsv	调用者清栈		Bytes that the caller removes from the stack. (+N): and further parameters. (ebp): the stack pointer stays lower until the caller restores it from ebp
+functions.tsv	虚函数位置		Places in virtual tables that hold the function
+functions.tsv	编译后不传的参数		Parameters that the source has but the machine code does not take
+functions.tsv	合并的函数个数		Number of functions that share this address, empty for one
+functions.tsv	原表的函数名		Name in the old table, if it was another one
+functions.tsv	原表行号		Row of the old table
+functions.tsv	说明		Description. \n stands for a new line
+functions.tsv	说明依据		Evidence for the description: places in the source, and remarks
+functions.tsv	各版本附注		What is different in single builds, such as ML1：机器码不同 (other machine code) or ML1：不存在 (not there). \n stands between two remarks
+function-names.tsv	1051地址		Address in the original
+function-names.tsv	序号		Number of the name at this address
+function-names.tsv	修饰名		Decorated name, as in MAP files
+function-names.tsv	函数		Name
+function-names.tsv	名称依据		Evidence for the name
+function-names.tsv	名称依据	beta-map	The MAP file of the beta version 0.9.9.1029 has exactly this name
+function-names.tsv	名称依据	VC8-library	A name in the runtime library of Visual C++ 2005 SP1
+function-names.tsv	名称依据	VC8-header	A template in the headers of Visual C++ 2005 SP1
+function-names.tsv	名称依据	prior-reconstruction	A name that an earlier reconstruction project used, presumed
+function-names.tsv	名称依据	system-library	A library of the Windows development kit
+function-names.tsv	名称依据	beta-type	The type information of the beta version has this member function
+function-names.tsv	名称依据	generated	The compiler makes this function by itself
+function-names.tsv	名称依据	project-name	A name that this project chose
+function-names.tsv	名称依据	public-source	The public source of the PopCap framework
+function-names.tsv	名称依据	placeholder	No name, only a place
+merged-functions.tsv	编号		Number of the function, as in functions.tsv
+merged-functions.tsv	1051地址		Address in the original
+merged-functions.tsv	函数个数		Number of functions that share this address
+merged-functions.tsv	依据		Evidence for the copy that the original kept
+merged-functions.tsv	依据	推断	Inferred from the order of the functions, only one copy fits
+merged-functions.tsv	依据	只能确定目标文件	Only the object file is certain
+merged-functions.tsv	依据	没有定论，写的是 ML7 留下的一份	Open, the row names the copy of ML7
+merged-functions.tsv	依据	没有定论，写的是原表的名字	Open, the row has the name of the old table
+merged-functions.tsv	原版留下的函数		Copy that the original kept
+merged-functions.tsv	原版的修饰名		Its decorated name
+merged-functions.tsv	原版的目标文件		Its object file
+merged-functions.tsv	ML7留下的函数		Copy that ML7 kept, from the record of its linker
+merged-functions.tsv	ML7的修饰名		Its decorated name
+merged-functions.tsv	ML7的目标文件		Its object file
+merged-functions.tsv	ML4留下的函数		Copy that ML4 kept, from the record of its linker
+merged-functions.tsv	ML4的修饰名		Its decorated name
+merged-functions.tsv	ML4的目标文件		Its object file
+merged-functions.tsv	可能的几份		All copies that fit, if several do
+globals.tsv	1051地址		Address in the original, - if it is only presumed
+globals.tsv	ML7地址		Address in ML7, which is also the one in the original as far as that is known
+globals.tsv	ML4地址		Address in the ML4 build
+globals.tsv	ML3地址		Address in the ML3 build
+globals.tsv	ML1地址		Address in the ML1 build, - if it is not there
+globals.tsv	段		Section
+globals.tsv	段	init	.data, with contents in the file
+globals.tsv	段	bss	.data, without contents in the file
+globals.tsv	段	rdata	.rdata, constant data
+globals.tsv	名字		Name, as in the MAP file or in the debug information
+globals.tsv	类型		Type
+globals.tsv	字节		Size in bytes, a decimal number
+globals.tsv	ML1字节		Size in the ML1 build, - if it is not there
+globals.tsv	种类		Kind of the name
+globals.tsv	种类	named	A name that all object files can use
+globals.tsv	种类	file-static	A static variable of one source file
+globals.tsv	种类	static	A static variable inside of a function
+globals.tsv	种类	guard	Records which static variables of a function have their first value
+globals.tsv	函数		Function that the static variable belongs to
+globals.tsv	目标文件		Object file that the data come from, or the DLL of an import
+globals.tsv	说明		Description
+globals.tsv	来历		Origin of the description
+globals.tsv	来历	规则	Written for all of a kind
+globals.tsv	来历	新写	Written for this item
+globals.tsv	来历	推断	Inferred, for example only from the contents
+globals.tsv	定位依据		Evidence for the place in the original, see README.md
+globals.tsv	定位依据	引用	The code or other data have its address, in the same place as in ML7
+globals.tsv	定位依据	名称和内容	The name in ML7, and the same contents
+globals.tsv	定位依据	名称	The name in ML7 only
+globals.tsv	定位依据	相同的几个之一	One of several copies with the same contents, in the order of ML7
+globals.tsv	定位依据	推定	Presumed from ML7
+globals.tsv	第423轮的依据		Older evidence, from the time when the regular build of round 423 was in use
+globals.tsv	第423轮的依据	anchor	Start of a block in the list for the relaid file of that time
+globals.tsv	第423轮的依据	span	Inside of such a block
+globals.tsv	第423轮的依据	gap-same-delta	Between two matched pieces of data that had moved by the same distance
+globals.tsv	第423轮的依据	gap	Between two matched pieces of data
+globals.tsv	第423轮的依据	inner+bytes	Matched by references inside of it and by its contents
+globals.tsv	第423轮的依据	paired-interior-ref	Matched by references inside of it
+globals.tsv	候选		Place in the original that this older evidence suggests, if the present one only presumes it
+classes.tsv	类		Class or structure
+classes.tsv	大小		Size in bytes, hexadecimal
+classes.tsv	基类		Base classes and their offsets
+classes.tsv	源码		Place of the declaration
+classes.tsv	说明		Description
+class-members.tsv	类		Class that has the member, also if a base class declares it
+class-members.tsv	偏移		Offset in the object, hexadecimal
+class-members.tsv	字节		Size in bytes, a decimal number
+class-members.tsv	类型		Type
+class-members.tsv	名字		Name
+class-members.tsv	声明于		Base class that declares it, - for the class itself
+class-members.tsv	源码		Place of the declaration
+class-members.tsv	说明		Description
+class-members.tsv	来历		Origin of the description
+class-members.tsv	来历	沿用	From the old table, which was right
+class-members.tsv	来历	补充	From the old table, extended
+class-members.tsv	来历	改正	Corrected
+class-members.tsv	来历	新写	Written for this item
+class-members.tsv	来历	规则	Written for all of a kind
+class-members.tsv	依据		Evidence for the description: places in the source, and remarks
+enums.tsv	枚举		Enumeration
+enums.tsv	值		Value, a decimal number
+enums.tsv	名字		Name
+enums.tsv	说明		Description
+enums.tsv	来历		Origin of the description
+enums.tsv	来历	沿用	From the old table, which was right
+enums.tsv	来历	补充	From the old table, extended
+enums.tsv	来历	改正	Corrected
+enums.tsv	来历	新写	Written for this item
+enums.tsv	来历	只有名字	No description, only the name
+enums.tsv	依据		Evidence for the description: places in the source, and remarks
+enums.tsv	源码		Place of the declaration
+enums.tsv	测试版1029的值		Value of the same name in the beta version 0.9.9.1029, - if it has none
+paths.tsv	层		Number of pointers on the way from the LawnApp object
+paths.tsv	成员		Member that has the address of the object
+paths.tsv	类		Class of the object
+paths.tsv	1051地址		The way to the object in the original. [x] stands for the four bytes at x
+paths.tsv	ML4地址		The way in the ML4 build
+paths.tsv	ML3地址		The way in the ML3 build
+paths.tsv	ML1地址		The way in the ML1 build
+paths.tsv	说明		Description
+addresses-in-notes.tsv	1051地址		Address in the original that a description mentions
+addresses-in-notes.tsv	ML4地址		Its place in the ML4 build
+addresses-in-notes.tsv	ML3地址		Its place in the ML3 build
+addresses-in-notes.tsv	ML1地址		Its place in the ML1 build, - if it is not there
+addresses-in-notes.tsv	是什么		What is there. X 里面 means inside of the function X. X 的入口，距 Y means the entry X, counted from the start of the function Y
+addresses-in-notes.tsv	出现次数		How often the descriptions mention it
+source-lines.tsv	file		File in the source, ML4/src/
+source-lines.tsv	lines		A line, or the first and the last one
+source-lines.tsv	sha256_16		First 16 digits of the SHA-256 of this text, without carriage returns and without spaces and tabs at the ends of lines
+columns.tsv	file		File in this folder
+columns.tsv	column		Column of the file
+columns.tsv	word		Empty in the row of the column itself, otherwise a fixed word that the column can have
+columns.tsv	english		Meaning

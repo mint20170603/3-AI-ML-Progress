@@ -1,0 +1,72 @@
+层	成员	类	1051地址	ML4地址	ML3地址	ML1地址	说明
+1	LawnApp::mWidgetManager	Sexy::WidgetManager	[[6A9EC0]+320]	[[6A9EC8]+320]	[[6A9EC8]+320]	[[6A8EC8]+320]	控件管理器，分发输入并更新、绘制所有控件
+1	LawnApp::mDDInterface	Sexy::DDInterface	[[6A9EC0]+36C]	[[6A9EC8]+36C]	[[6A9EC8]+36C]	[[6A8EC8]+36C]	DirectDraw 显示接口
+1	LawnApp::mMusicInterface	Sexy::MusicInterface	[[6A9EC0]+374]	[[6A9EC8]+374]	[[6A9EC8]+374]	[[6A8EC8]+374]	音乐接口，本作为 BassMusicInterface
+1	LawnApp::mSoundManager	Sexy::SoundManager	[[6A9EC0]+4B4]	[[6A9EC8]+4B4]	[[6A9EC8]+4B4]	[[6A8EC8]+4B4]	音效管理器
+1	LawnApp::mResourceManager	Sexy::ResourceManager	[[6A9EC0]+634]	[[6A9EC8]+634]	[[6A9EC8]+634]	[[6A8EC8]+634]	资源管理器，按 resources.xml 载入图片、声音、字体
+1	LawnApp::mBetaSupport	Sexy::BetaSupport	[[6A9EC0]+644]	[[6A9EC8]+644]	[[6A9EC8]+644]	[[6A8EC8]+644]	Beta 测试版的登录验证对象；启动时建立，析构时删除，正式版没有用到
+1	LawnApp::mBoard	Board	[[6A9EC0]+768]	[[6A9EC8]+768]	[[6A9EC8]+768]	[[6A8EC8]+768]	当前关卡对象，禅境花园和智慧树也算；不在关卡中时为空
+2	Board::mZombies	Zombie	[[[6A9EC0]+768]+90]+i×15C	[[[6A9EC8]+768]+90]+i×15C	[[[6A9EC8]+768]+90]+i×15C	[[[6A8EC8]+768]+90]+i×15C	第 i 项：僵尸
+2	Board::mPlants	Plant	[[[6A9EC0]+768]+AC]+i×14C	[[[6A9EC8]+768]+AC]+i×14C	[[[6A9EC8]+768]+AC]+i×14C	[[[6A8EC8]+768]+AC]+i×14C	第 i 项：植物
+2	Board::mProjectiles	Projectile	[[[6A9EC0]+768]+C8]+i×94	[[[6A9EC8]+768]+C8]+i×94	[[[6A9EC8]+768]+C8]+i×94	[[[6A8EC8]+768]+C8]+i×94	第 i 项：子弹
+2	Board::mCoins	Coin	[[[6A9EC0]+768]+E4]+i×D8	[[[6A9EC8]+768]+E4]+i×D8	[[[6A9EC8]+768]+E4]+i×D8	[[[6A8EC8]+768]+E4]+i×D8	第 i 项：掉落物：阳光、钱币、奖杯、植物卡等
+2	Board::mLawnMowers	LawnMower	[[[6A9EC0]+768]+100]+i×48	[[[6A9EC8]+768]+100]+i×48	[[[6A9EC8]+768]+100]+i×48	[[[6A8EC8]+768]+100]+i×48	第 i 项：小推车
+2	Board::mGridItems	GridItem	[[[6A9EC0]+768]+11C]+i×EC	[[[6A9EC8]+768]+11C]+i×EC	[[[6A9EC8]+768]+11C]+i×EC	[[[6A8EC8]+768]+11C]+i×EC	第 i 项：场地物品：墓碑、弹坑、梯子、罐子、耙子等
+2	Board::mCursorObject	CursorObject	[[[6A9EC0]+768]+138]	[[[6A9EC8]+768]+138]	[[[6A9EC8]+768]+138]	[[[6A8EC8]+768]+138]	鼠标手持物对象，记录光标类型和拿着的植物或工具
+2	Board::mCursorPreview	CursorPreview	[[[6A9EC0]+768]+13C]	[[[6A9EC8]+768]+13C]	[[[6A9EC8]+768]+13C]	[[[6A8EC8]+768]+13C]	鼠标所指格子上的种植预览对象，可种时显示半透明植物
+2	Board::mAdvice	MessageWidget	[[[6A9EC0]+768]+140]	[[[6A9EC8]+768]+140]	[[[6A9EC8]+768]+140]	[[[6A8EC8]+768]+140]	屏幕提示文字控件（MessageWidget）
+2	Board::mSeedBank	SeedBank	[[[6A9EC0]+768]+144]	[[[6A9EC8]+768]+144]	[[[6A9EC8]+768]+144]	[[[6A8EC8]+768]+144]	卡槽对象，含各张卡片
+3	SeedBank::mSeedPackets	SeedPacket	[[[6A9EC0]+768]+144]+28+i×50	[[[6A9EC8]+768]+144]+28+i×50	[[[6A9EC8]+768]+144]+28+i×50	[[[6A8EC8]+768]+144]+28+i×50	第 i 项，共 10 项：卡槽里的一张卡片
+2	Board::mMenuButton	GameButton	[[[6A9EC0]+768]+148]	[[[6A9EC8]+768]+148]	[[[6A9EC8]+768]+148]	[[[6A8EC8]+768]+148]	菜单按钮；花园、智慧树等模式中是“主菜单”按钮
+2	Board::mStoreButton	GameButton	[[[6A9EC0]+768]+14C]	[[[6A9EC8]+768]+14C]	[[[6A9EC8]+768]+14C]	[[[6A8EC8]+768]+14C]	花园和智慧树的商店按钮、谁笑到最后的开始进攻按钮；一般关卡为空指针
+2	Board::mToolTip	ToolTipWidget	[[[6A9EC0]+768]+154]	[[[6A9EC8]+768]+154]	[[[6A9EC8]+768]+154]	[[[6A8EC8]+768]+154]	鼠标悬停提示框（ToolTipWidget）
+2	Board::mDebugFont	Sexy::Font	[[[6A9EC0]+768]+158]	[[[6A9EC8]+768]+158]	[[[6A9EC8]+768]+158]	[[[6A8EC8]+768]+158]	调试文字用的字体（Arial Unicode MS，10 号）
+2	Board::mCutScene	CutScene	[[[6A9EC0]+768]+15C]	[[[6A9EC8]+768]+15C]	[[[6A9EC8]+768]+15C]	[[[6A8EC8]+768]+15C]	过场控制对象：开场、选卡、戴夫对话、失败等过场；内部计时单位为毫秒
+3	CutScene::mUpsellChallengeScreen	ChallengeScreen	[[[[6A9EC0]+768]+15C]+44]	[[[[6A9EC8]+768]+15C]+44]	[[[[6A9EC8]+768]+15C]+44]	[[[[6A8EC8]+768]+15C]+44]	推销过场里展示的小游戏选关界面，平时为空指针
+2	Board::mChallenge	Challenge	[[[6A9EC0]+768]+160]	[[[6A9EC8]+768]+160]	[[[6A9EC8]+768]+160]	[[[6A8EC8]+768]+160]	小游戏、解谜、生存等玩法的数据和控制对象
+2	Board::mRowPickingArray	TodSmoothArray	[[6A9EC0]+768]+654+i×10	[[6A9EC8]+768]+654+i×10	[[6A9EC8]+768]+654+i×10	[[6A8EC8]+768]+654+i×10	第 i 项，共 6 项：平滑随机数组的一项（选行用）
+1	LawnApp::mTitleScreen	TitleScreen	[[6A9EC0]+76C]	[[6A9EC8]+76C]	[[6A9EC8]+76C]	[[6A8EC8]+76C]	加载界面；加载完成后删除，变为空
+1	LawnApp::mGameSelector	GameSelector	[[6A9EC0]+770]	[[6A9EC8]+770]	[[6A9EC8]+770]	[[6A8EC8]+770]	主菜单界面；不在主菜单时为空
+1	LawnApp::mSeedChooserScreen	SeedChooserScreen	[[6A9EC0]+774]	[[6A9EC8]+774]	[[6A9EC8]+774]	[[6A8EC8]+774]	选卡界面；每关开场时建立，开始战斗后为空
+2	SeedChooserScreen::mStartButton	GameButton	[[[6A9EC0]+774]+88]	[[[6A9EC8]+774]+88]	[[[6A9EC8]+774]+88]	[[[6A8EC8]+774]+88]	开始按钮；选满卡槽才能按，按下后开始关卡
+2	SeedChooserScreen::mRandomButton	GameButton	[[[6A9EC0]+774]+8C]	[[[6A9EC8]+774]+8C]	[[[6A9EC8]+774]+8C]	[[[6A8EC8]+774]+8C]	随机选卡按钮（调试用）：补满空格并直接开始；开启作弊键时才显示
+2	SeedChooserScreen::mViewLawnButton	GameButton	[[[6A9EC0]+774]+90]	[[[6A9EC8]+774]+90]	[[[6A9EC8]+774]+90]	[[[6A8EC8]+774]+90]	查看草坪按钮；只在生存模式中途重新选卡时显示
+2	SeedChooserScreen::mStoreButton	GameButton	[[[6A9EC0]+774]+94]	[[[6A9EC8]+774]+94]	[[[6A9EC8]+774]+94]	[[[6A8EC8]+774]+94]	商店按钮：打开商店；商店未开放时隐藏
+2	SeedChooserScreen::mAlmanacButton	GameButton	[[[6A9EC0]+774]+98]	[[[6A9EC8]+774]+98]	[[[6A9EC8]+774]+98]	[[[6A8EC8]+774]+98]	图鉴按钮：打开图鉴；图鉴未开放时隐藏
+2	SeedChooserScreen::mMenuButton	GameButton	[[[6A9EC0]+774]+9C]	[[[6A9EC8]+774]+9C]	[[[6A9EC8]+774]+9C]	[[[6A8EC8]+774]+9C]	菜单按钮：打开选项菜单
+2	SeedChooserScreen::mImitaterButton	GameButton	[[[6A9EC0]+774]+A0]	[[[6A9EC8]+774]+A0]	[[[6A9EC8]+774]+A0]	[[[6A8EC8]+774]+A0]	模仿者按钮：打开选择被模仿植物的窗口；没买时隐藏，已选模仿者时禁用
+2	SeedChooserScreen::mChosenSeeds	ChosenSeed	[[6A9EC0]+774]+A4+i×3C	[[6A9EC8]+774]+A4+i×3C	[[6A9EC8]+774]+A4+i×3C	[[6A8EC8]+774]+A4+i×3C	第 i 项，共 53 项：选卡界面里的一张卡片
+2	SeedChooserScreen::mToolTip	ToolTipWidget	[[[6A9EC0]+774]+D28]	[[[6A9EC8]+774]+D28]	[[[6A9EC8]+774]+D28]	[[[6A8EC8]+774]+D28]	鼠标停在卡上时显示的提示框
+1	LawnApp::mAwardScreen	AwardScreen	[[6A9EC0]+778]	[[6A9EC8]+778]	[[6A9EC8]+778]	[[6A8EC8]+778]	过关奖励界面，也用来显示帮助便条；未显示时为空
+1	LawnApp::mCreditScreen	CreditScreen	[[6A9EC0]+77C]	[[6A9EC8]+77C]	[[6A9EC8]+77C]	[[6A8EC8]+77C]	片尾 MV 界面；未播放时为空
+1	LawnApp::mChallengeScreen	ChallengeScreen	[[6A9EC0]+780]	[[6A9EC8]+780]	[[6A9EC8]+780]	[[6A8EC8]+780]	小游戏、解谜、生存模式的选关界面；未显示时为空
+1	LawnApp::mSoundSystem	TodFoley	[[6A9EC0]+784]	[[6A9EC8]+784]	[[6A9EC8]+784]	[[6A8EC8]+784]	音效播放系统 TodFoley 的指针
+1	LawnApp::mPoolEffect	PoolEffect	[[6A9EC0]+818]	[[6A9EC8]+818]	[[6A9EC8]+818]	[[6A8EC8]+818]	泳池水面效果对象
+1	LawnApp::mZenGarden	ZenGarden	[[6A9EC0]+81C]	[[6A9EC8]+81C]	[[6A9EC8]+81C]	[[6A8EC8]+81C]	禅境花园管理对象
+1	LawnApp::mEffectSystem	EffectSystem	[[6A9EC0]+820]	[[6A9EC8]+820]	[[6A9EC8]+820]	[[6A8EC8]+820]	特效系统，管理动画、粒子、拖尾和附件
+2	EffectSystem::mParticleHolder	TodParticleHolder	[[[6A9EC0]+820]+0]	[[[6A9EC8]+820]+0]	[[[6A9EC8]+820]+0]	[[[6A8EC8]+820]+0]	粒子管理器，存放所有粒子系统、发射器和粒子（各最多 1024 个）
+3	TodParticleHolder::mParticleSystems	TodParticleSystem	[[[[6A9EC0]+820]+0]+0]+i×2C	[[[[6A9EC8]+820]+0]+0]+i×2C	[[[[6A9EC8]+820]+0]+0]+i×2C	[[[[6A8EC8]+820]+0]+0]+i×2C	第 i 项：一个正在播放的粒子效果
+3	TodParticleHolder::mEmitters	TodParticleEmitter	[[[[6A9EC0]+820]+0]+1C]+i×B0	[[[[6A9EC8]+820]+0]+1C]+i×B0	[[[[6A9EC8]+820]+0]+1C]+i×B0	[[[[6A8EC8]+820]+0]+1C]+i×B0	第 i 项：一个粒子发射器
+3	TodParticleHolder::mParticles	TodParticle	[[[[6A9EC0]+820]+0]+38]+i×A0	[[[[6A9EC8]+820]+0]+38]+i×A0	[[[[6A9EC8]+820]+0]+38]+i×A0	[[[[6A8EC8]+820]+0]+38]+i×A0	第 i 项：一个粒子
+2	EffectSystem::mTrailHolder	TrailHolder	[[[6A9EC0]+820]+4]	[[[6A9EC8]+820]+4]	[[[6A9EC8]+820]+4]	[[[6A8EC8]+820]+4]	拖尾管理器，最多 1024 个，每项 0xEC 字节；正式版没有生成拖尾的代码
+3	TrailHolder::mTrails	Trail	[[[[6A9EC0]+820]+4]+0]+i×EC	[[[[6A9EC8]+820]+4]+0]+i×EC	[[[[6A9EC8]+820]+4]+0]+i×EC	[[[[6A8EC8]+820]+4]+0]+i×EC	第 i 项：一条拖尾
+2	EffectSystem::mReanimationHolder	ReanimationHolder	[[[6A9EC0]+820]+8]	[[[6A9EC8]+820]+8]	[[[6A9EC8]+820]+8]	[[[6A8EC8]+820]+8]	动画管理器，存放所有动画（最多 1024 个）
+3	ReanimationHolder::mReanimations	Reanimation	[[[[6A9EC0]+820]+8]+0]+i×A0	[[[[6A9EC8]+820]+8]+0]+i×A0	[[[[6A9EC8]+820]+8]+0]+i×A0	[[[[6A8EC8]+820]+8]+0]+i×A0	第 i 项：一个正在播放的动画
+2	EffectSystem::mAttachmentHolder	AttachmentHolder	[[[6A9EC0]+820]+C]	[[[6A9EC8]+820]+C]	[[[6A9EC8]+820]+C]	[[[6A8EC8]+820]+C]	附件管理器，存放所有附件（把动画、粒子绑到物件上的记录，最多 1024 个）
+3	AttachmentHolder::mAttachments	Attachment	[[[[6A9EC0]+820]+C]+0]+i×30C	[[[[6A9EC8]+820]+C]+0]+i×30C	[[[[6A9EC8]+820]+C]+0]+i×30C	[[[[6A8EC8]+820]+C]+0]+i×30C	第 i 项：附件：最多 16 个挂接项
+1	LawnApp::mReanimatorCache	ReanimatorCache	[[6A9EC0]+824]	[[6A9EC8]+824]	[[6A9EC8]+824]	[[6A8EC8]+824]	动画预先画成的图像缓存（植物、僵尸、小推车）
+1	LawnApp::mProfileMgr	ProfileMgr	[[6A9EC0]+828]	[[6A9EC8]+828]	[[6A9EC8]+828]	[[6A8EC8]+828]	用户档案管理器，保存所有用户
+1	LawnApp::mPlayerInfo	PlayerInfo	[[6A9EC0]+82C]	[[6A9EC8]+82C]	[[6A9EC8]+82C]	[[6A8EC8]+82C]	当前用户的存档数据；没有用户时为空
+1	LawnApp::mLastLevelStats	LevelStats	[[6A9EC0]+830]	[[6A9EC8]+830]	[[6A9EC8]+830]	[[6A8EC8]+830]	上一关的统计对象，只记过关时未启动的小推车数；只写不读
+1	LawnApp::mMusic	Music	[[6A9EC0]+83C]	[[6A9EC8]+83C]	[[6A9EC8]+83C]	[[6A8EC8]+83C]	背景音乐管理对象
+1	LawnApp::mDRM	PopDRMComm	[[6A9EC0]+878]	[[6A9EC8]+878]	[[6A9EC8]+878]	[[6A8EC8]+878]	DRM 通信对象，启动时建立，用来查询是否已注册和发起购买
+1	LawnApp::mKonamiCheck	TypingCheck	[[6A9EC0]+890]	[[6A9EC8]+890]	[[6A9EC8]+890]	[[6A8EC8]+890]	检测按键“上上下下左右左右BA”；输入后只播放一个音效
+1	LawnApp::mMustacheCheck	TypingCheck	[[6A9EC0]+894]	[[6A9EC8]+894]	[[6A9EC8]+894]	[[6A8EC8]+894]	检测输入 mustache，切换胡子模式
+1	LawnApp::mMoustacheCheck	TypingCheck	[[6A9EC0]+898]	[[6A9EC8]+898]	[[6A9EC8]+898]	[[6A8EC8]+898]	检测输入 moustache（英式拼写），同样切换胡子模式
+1	LawnApp::mSuperMowerCheck	TypingCheck	[[6A9EC0]+89C]	[[6A9EC8]+89C]	[[6A9EC8]+89C]	[[6A8EC8]+89C]	检测输入 trickedout，切换超级小推车模式
+1	LawnApp::mSuperMowerCheck2	TypingCheck	[[6A9EC0]+8A0]	[[6A9EC8]+8A0]	[[6A9EC8]+8A0]	[[6A8EC8]+8A0]	检测输入 tricked out（带空格），作用相同
+1	LawnApp::mFutureCheck	TypingCheck	[[6A9EC0]+8A4]	[[6A9EC8]+8A4]	[[6A9EC8]+8A4]	[[6A8EC8]+8A4]	检测输入 future，切换未来模式
+1	LawnApp::mPinataCheck	TypingCheck	[[6A9EC0]+8A8]	[[6A9EC8]+8A8]	[[6A9EC8]+8A8]	[[6A8EC8]+8A8]	检测输入 pinata，切换皮纳塔模式；智慧树高度要达到 1000
+1	LawnApp::mDanceCheck	TypingCheck	[[6A9EC0]+8AC]	[[6A9EC8]+8AC]	[[6A9EC8]+8AC]	[[6A8EC8]+8AC]	检测输入 dance，切换跳舞模式；智慧树高度要达到 500
+1	LawnApp::mDaisyCheck	TypingCheck	[[6A9EC0]+8B0]	[[6A9EC8]+8B0]	[[6A9EC8]+8B0]	[[6A8EC8]+8B0]	检测输入 daisies，切换雏菊模式；智慧树高度要达到 100
+1	LawnApp::mSukhbirCheck	TypingCheck	[[6A9EC0]+8B4]	[[6A9EC8]+8B4]	[[6A9EC8]+8B4]	[[6A8EC8]+8B4]	检测输入 sukhbir，切换 Sukhbir 模式

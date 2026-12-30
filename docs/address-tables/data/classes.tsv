@@ -1,0 +1,249 @@
+类	大小	基类	源码	说明
+AlmanacDialog	7E4	LawnDialog@0x0	Lawn/Widget/AlmanacDialog.h:25	图鉴对话
+AttachEffect	30	-	Sexy.TodLib/Attachment.h:20	挂接项：一个附件里挂着的一个特效（粒子、动画、拖尾或另一个附件）
+AttacherInfo	40	-	Sexy.TodLib/Attachment.h:30	动画从属轨道的名字解析出来的信息
+Attachment	308	-	Sexy.TodLib/Attachment.h:42	附件：最多 16 个挂接项
+AttachmentHolder	1C	-	Sexy.TodLib/Attachment.h:86	全部附件的内存池
+AwardScreen	9C	Sexy::Widget@0x0	Lawn/Widget/AwardScreen.h:10	奖励界面
+BASS_3DVECTOR	C	-	SexyAppFramework/bass.h:294	BASS 库的三维向量
+BeghouledBoardState	D8	-	Lawn/Challenge.h:44	宝石迷阵棋盘的临时副本
+Board	57B0	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	Lawn/Board.h:114	战场
+BungeeDropGrid	28C	-	Lawn/Board.h:107	蹦极僵尸空降时可选的格子表
+Challenge	BC	-	Lawn/Challenge.h:50	小游戏、解谜和生存模式的关卡状态
+ChallengeDefinition	18	-	Lawn/Widget/ChallengeScreen.h:62	一个小游戏、解谜或生存关卡在选择页上的定义
+ChallengeScreen	1E4	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	Lawn/Widget/ChallengeScreen.h:16	小游戏、解谜和生存模式的选择界面
+CheatDialog	178	LawnDialog@0x0,Sexy::EditListener@0x16c	Lawn/Widget/CheatDialog.h:7	作弊对话（输入关卡号）
+ChosenSeed	3C	-	Lawn/Widget/SeedChooserScreen.h:17	选卡界面里的一张卡片
+Coin	D0	GameObject@0x0	Lawn/Coin.h:14	掉落物：阳光、钱币、奖杯、植物卡等
+CompressedDefinitionHeader	8	-	Sexy.TodLib/Definition.h:125	编译后定义文件的文件头
+ContinueDialog	174	LawnDialog@0x0	Lawn/Widget/ContinueDialog.h:6	继续游戏对话
+CreditScreen	F8	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	Lawn/Widget/CreditScreen.h:64	制作人员名单（僵尸 MV）界面
+CreditsTiming	10	-	Lawn/Widget/CreditScreen.h:45	制作人员名单里一句歌词或一个词的时间
+CursorObject	4C	GameObject@0x0	Lawn/CursorObject.h:6	鼠标上拿着的东西
+CursorPreview	2C	GameObject@0x0	Lawn/CursorObject.h:28	种植预览（格子上半透明的植物）
+CutScene	4C	-	Lawn/Cutscene.h:13	开场动画（选卡前后的镜头和僵尸列队）
+DataArray<Attachment>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Attachment>::DataArrayItem	30C	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Coin>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Coin>::DataArrayItem	D8	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<GridItem>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<GridItem>::DataArrayItem	EC	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<LawnMower>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<LawnMower>::DataArrayItem	48	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Plant>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Plant>::DataArrayItem	14C	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Projectile>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Projectile>::DataArrayItem	94	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Reanimation>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Reanimation>::DataArrayItem	A0	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<TodParticle>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<TodParticle>::DataArrayItem	A0	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<TodParticleEmitter>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<TodParticleEmitter>::DataArrayItem	B0	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<TodParticleSystem>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<TodParticleSystem>::DataArrayItem	2C	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Trail>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Trail>::DataArrayItem	EC	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataArray<Zombie>	1C	-	Sexy.TodLib/DataArray.h:18	定长对象数组
+DataArray<Zombie>::DataArrayItem	15C	-	Sexy.TodLib/DataArray.h:21	数组的一项：对象加上它的编号
+DataReader	18	-	Lawn/System/DataSync.h:6	存档读取器
+DataSync	3C	-	Lawn/System/DataSync.h:80	存档同步器：同一段代码既能读又能写
+DataWriter	14	-	Lawn/System/DataSync.h:42	存档写入器
+DefField	10	-	Sexy.TodLib/Definition.h:50	定义文件里一个字段的描述
+DefLoadResPath	8	-	Sexy.TodLib/Definition.h:137	按名字前缀找资源的目录
+DefMap	C	-	Sexy.TodLib/Definition.h:69	定义文件里一种结构的描述
+DefSymbol	8	-	Sexy.TodLib/Definition.h:35	定义文件里一个符号名和它的值
+DefinitionArrayDef	8	-	Sexy.TodLib/Definition.h:110	定义文件里的数组（指针和项数）
+EffectSystem	10	-	Sexy.TodLib/EffectSystem.h:135	特效系统：粒子、拖尾、动画和附件的内存池
+FloatParameterTrack	8	-	Sexy.TodLib/TodParticle.h:86	浮点参数轨道：随时间变化的一个数
+FloatParameterTrackNode	14	-	Sexy.TodLib/TodParticle.h:71	浮点参数轨道的一个节点
+FoleyInstance	14	-	Sexy.TodLib/TodFoley.h:168	一种音效的一个播放实例
+FoleyParams	34	-	Sexy.TodLib/TodFoley.h:135	一种音效的参数
+FoleyTypeData	A4	-	Sexy.TodLib/TodFoley.h:181	一种音效的全部播放实例
+GameButton	130	-	Lawn/Widget/GameButton.h:11	游戏自己的按钮（不是控件）
+GameObject	24	-	Lawn/GameObject.h:11	战场物体的基类
+GameOverDialog	170	LawnDialog@0x0	Lawn/Widget/LawnDialog.h:84	游戏结束对话
+GameSelector	130	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	Lawn/Widget/GameSelector.h:28	主菜单
+GridItem	E8	-	Lawn/GridItem.h:24	场地物品：墓碑、弹坑、梯子、罐子、耙子等
+HitResult	8	-	Lawn/Board.h:56	鼠标点中的物体
+ImitaterDialog	174	LawnDialog@0x0	Lawn/Widget/ImitaterDialog.h:7	模仿者的选卡对话
+LawnApp	8C8	Sexy::SexyApp@0x0	LawnApp.h:60	游戏的应用程序对象（主基址指向它）
+LawnDialog	16C	Sexy::Dialog@0x0	Lawn/Widget/LawnDialog.h:48	游戏对话的基类
+LawnEditWidget	12C	Sexy::EditWidget@0x0	Lawn/LawnCommon.h:22	游戏的输入框
+LawnMower	44	-	Lawn/LawnMower.h:16	小推车
+LevelStats	4	-	LawnApp.h:50	本关的统计
+MagnetItem	14	-	Lawn/Plant.h:130	磁力菇或吸金磁吸到的一件物品
+MessageWidget	31C	-	Lawn/MessageWidget.h:17	战场上的提示文字
+MotionTrailFrame	C	-	Lawn/GridItem.h:16	蜗牛残影的一帧
+Music	4C	-	Lawn/System/Music.h:75	音乐系统
+MusicFileData	4	-	Lawn/System/Music.h:68	已读入内存的音乐文件
+NewLawnButton	170	Sexy::DialogButton@0x0	Lawn/Widget/GameButton.h:86	游戏对话和菜单用的按钮控件
+NewOptionsDialog	180	Sexy::Dialog@0x0,Sexy::SliderListener@0x150,Sexy::CheckboxListener@0x154	Lawn/Widget/NewOptionsDialog.h:17	选项对话
+NewUserDialog	178	LawnDialog@0x0,Sexy::EditListener@0x16c	Lawn/Widget/NewUserDialog.h:7	新建或改名用户的对话
+ParticleField	14	-	Sexy.TodLib/TodParticle.h:98	粒子场：改变粒子运动的一种作用
+ParticleParams	8	-	Sexy.TodLib/TodParticle.h:194	一种粒子效果的编号和文件名
+ParticleRenderParams	2C	-	Sexy.TodLib/TodParticle.h:254	绘制一个粒子要用的参数
+Plant	148	GameObject@0x0	Lawn/Plant.h:145	植物
+PlantDefinition	24	-	Lawn/Plant.h:306	一种植物的定义
+PlantsOnLawn	10	-	Lawn/Board.h:98	一个格子上的各层植物
+PlayerInfo	4818	-	Lawn/System/PlayerInfo.h:44	用户存档
+PoolEffect	10	-	Lawn/System/PoolEffect.h:18	泳池水面效果
+PopDRMComm	60	-	Lawn/System/PopDRMComm.h:7	和 PopCap 防拷贝程序通信的对象
+PottedPlant	58	-	Lawn/System/PlayerInfo.h:11	禅境花园里的一盆植物
+ProfileMgr	18	-	Lawn/System/ProfileMgr.h:13	用户存档管理器
+Projectile	90	GameObject@0x0	Lawn/Projectile.h:24	子弹
+ProjectileDefinition	C	-	Lawn/Projectile.h:15	一种子弹的定义
+ReanimAtlas	508	-	Sexy.TodLib/ReanimAtlas.h:31	一个动画用到的贴图拼成的图集
+ReanimAtlasImage	14	-	Sexy.TodLib/ReanimAtlas.h:16	图集里的一张小图
+ReanimCacheImageVariation	C	-	Lawn/System/ReanimationLawn.h:14	缓存的植物外观变体
+Reanimation	9C	-	Sexy.TodLib/Reanimator.h:178	一个正在播放的动画
+ReanimationHolder	1C	-	Sexy.TodLib/Reanimator.h:110	全部动画的内存池
+ReanimationParams	C	-	Sexy.TodLib/Reanimator.h:78	一种动画的编号、文件名和标志
+ReanimationWidget	9C	Sexy::Widget@0x0	Lawn/Widget/LawnDialog.h:25	播放动画的控件
+ReanimatorCache	184	-	Lawn/System/ReanimationLawn.h:24	植物、僵尸和小推车静态图的缓存
+ReanimatorDefinition	10	-	Sexy.TodLib/Reanimator.h:57	一种动画的定义
+ReanimatorFrameTime	C	-	Sexy.TodLib/Reanimator.h:129	当前时刻落在哪两帧之间
+ReanimatorTrack	C	-	Sexy.TodLib/Reanimator.h:41	动画定义里的一条轨道
+ReanimatorTrackInstance	60	-	Sexy.TodLib/Reanimator.h:156	一个动画里一条轨道的状态
+ReanimatorTransform	2C	-	Sexy.TodLib/Reanimator.h:137	一条轨道在一帧里的变换
+RenderItem	C	-	Lawn/Board.h:63	一个要绘制的物体和它的图层
+SaveFileHeader	C	-	Lawn/System/SaveGame.h:24	关卡存档的文件头
+SaveGameContext	24	-	Lawn/System/SaveGame.h:31	读写关卡存档的上下文
+SeedBank	350	GameObject@0x0	Lawn/SeedPacket.h:46	卡槽
+SeedChooserScreen	D40	Sexy::Widget@0x0	Lawn/Widget/SeedChooserScreen.h:37	选卡界面
+SeedPacket	50	GameObject@0x0	Lawn/SeedPacket.h:12	卡槽里的一张卡片
+Sexy::ActiveFontLayer	1C	-	SexyAppFramework/ImageFont.h:109	按当前缩放准备好的字体图层
+Sexy::AnimInfo	30	-	SexyAppFramework/Image.h:27	贴图的动画信息（帧数、延迟）
+Sexy::AutoModalFlags	C	-	SexyAppFramework/Flags.h:51	作用域内自动恢复的模态标志
+Sexy::BASS_INSTANCE	D4	-	SexyAppFramework/BassLoader.h:15	bass.dll 的函数指针表
+Sexy::BassMusicInfo	28	-	SexyAppFramework/BassMusicInterface.h:12	BASS 的一首音乐
+Sexy::BassMusicInterface	18	Sexy::MusicInterface@0x0	SexyAppFramework/BassMusicInterface.h:30	用 BASS 播放音乐的接口
+Sexy::BetaSupport	250	-	SexyAppFramework/BetaSupport.h:18	测试版的提交结果和验证功能
+Sexy::Buffer	20	-	SexyAppFramework/Buffer.h:12	字节缓冲区
+Sexy::ButtonListener	4	-	SexyAppFramework/ButtonListener.h:7	按钮事件的接收者（接口）
+Sexy::ButtonWidget	120	Sexy::Widget@0x0	SexyAppFramework/ButtonWidget.h:12	按钮控件
+Sexy::CharData	2C	-	SexyAppFramework/ImageFont.h:16	字体里一个字符的数据
+Sexy::Checkbox	EC	Sexy::Widget@0x0	SexyAppFramework/Checkbox.h:12	复选框控件
+Sexy::CheckboxListener	4	-	SexyAppFramework/CheckboxListener.h:7	复选框事件的接收者（接口）
+Sexy::Color	10	-	SexyAppFramework/Color.h:13	颜色（红、绿、蓝、不透明度）
+Sexy::CritSect	18	-	SexyAppFramework/CritSect.h:11	临界区
+Sexy::D3DInterface	58	-	SexyAppFramework/D3DInterface.h:84	Direct3D 绘图接口
+Sexy::DDImage	EC	Sexy::MemoryImage@0x0	SexyAppFramework/DDImage.h:13	DirectDraw 贴图
+Sexy::DDInterface	D50	Sexy::NativeDisplay@0x0	SexyAppFramework/DDInterface.h:24	DirectDraw 接口
+Sexy::DSoundInstance	38	Sexy::SoundInstance@0x0	SexyAppFramework/DSoundInstance.h:12	DirectSound 音效的一个实例
+Sexy::DataElement	8	-	SexyAppFramework/DescParser.h:10	描述文件里的一个元素
+Sexy::DescParser	6C	Sexy::EncodingParser@0x0	SexyAppFramework/DescParser.h:66	描述文件的解析器
+Sexy::Dialog	150	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	SexyAppFramework/Dialog.h:22	对话控件
+Sexy::DialogButton	138	Sexy::ButtonWidget@0x0	SexyAppFramework/DialogButton.h:9	对话上的按钮
+Sexy::DialogListener	4	-	SexyAppFramework/DialogListener.h:7	对话事件的接收者（接口）
+Sexy::Edge	20	-	SexyAppFramework/Graphics.h:19	多边形填充用的一条边
+Sexy::EditListener	4	-	SexyAppFramework/EditListener.h:10	输入框事件的接收者（接口）
+Sexy::EditWidget	124	Sexy::Widget@0x0	SexyAppFramework/EditWidget.h:12	输入框控件
+Sexy::EditWidget::WidthCheck	8	-	SexyAppFramework/EditWidget.h:30	输入框的宽度限制
+Sexy::EncodingParser	20	-	SexyAppFramework/EncodingParser.h:16	按编码读取字符的解析器
+Sexy::FlagsMod	8	-	SexyAppFramework/Flags.h:7	控件标志的增减
+Sexy::Font	14	-	SexyAppFramework/Font.h:13	字体的基类
+Sexy::FontData	D8	Sexy::DescParser@0x0	SexyAppFramework/ImageFont.h:74	图片字体的数据
+Sexy::FontLayer	D8	-	SexyAppFramework/ImageFont.h:32	图片字体的一个图层
+Sexy::Graphics	68	Sexy::GraphicsState@0x4	SexyAppFramework/Graphics.h:56	绘图对象
+Sexy::GraphicsAutoState	4	-	SexyAppFramework/Graphics.h:181	作用域内自动恢复的绘图状态
+Sexy::GraphicsState	4C	-	SexyAppFramework/Graphics.h:29	绘图状态（平移、裁剪、颜色等）
+Sexy::HTTPTransfer	100	-	SexyAppFramework/HTTPTransfer.h:9	HTTP 传输
+Sexy::HyperlinkWidget	148	Sexy::ButtonWidget@0x0	SexyAppFramework/HyperlinkWidget.h:9	超链接控件
+Sexy::Image	38	-	SexyAppFramework/Image.h:49	贴图的基类
+Sexy::ImageFont	50	Sexy::Font@0x0	SexyAppFramework/ImageFont.h:140	图片字体
+Sexy::Insets	10	-	SexyAppFramework/Insets.h:7	四边的边距
+Sexy::ListDataElement	18	Sexy::DataElement@0x0	SexyAppFramework/DescParser.h:40	描述文件里的列表
+Sexy::ListListener	4	-	SexyAppFramework/ListListener.h:7	列表事件的接收者（接口）
+Sexy::ListWidget	F8	Sexy::Widget@0x0,Sexy::ScrollListener@0x88	SexyAppFramework/ListWidget.h:17	列表控件
+Sexy::MTRand	9C4	-	SexyAppFramework/MTRand.h:11	梅森旋转随机数发生器
+Sexy::MemoryImage	6C	Sexy::Image@0x0	SexyAppFramework/MemoryImage.h:19	内存贴图
+Sexy::ModalFlags	C	-	SexyAppFramework/Flags.h:31	控件遍历时的模态标志
+Sexy::MusicInterface	4	-	SexyAppFramework/MusicInterface.h:9	音乐接口的基类
+Sexy::NativeDisplay	2C	-	SexyAppFramework/NativeDisplay.h:10	屏幕像素格式
+Sexy::PerfTimer	18	-	SexyAppFramework/PerfTimer.h:11	高精度计时器
+Sexy::PreModalInfo	14	-	SexyAppFramework/WidgetManager.h:29	进入模态前的焦点信息
+Sexy::Ratio	8	-	SexyAppFramework/Ratio.h:6	分数
+Sexy::RenderCommand	38	-	SexyAppFramework/ImageFont.h:126	文字绘制的一条命令
+Sexy::ResourceManager	CC	-	SexyAppFramework/ResourceManager.h:30	资源管理器
+Sexy::ResourceManager::BaseRes	6C	-	SexyAppFramework/ResourceManager.h:41	资源条目的基类
+Sexy::ResourceManager::FontRes	B8	Sexy::ResourceManager::BaseRes@0x0	SexyAppFramework/ResourceManager.h:86	字体资源条目
+Sexy::ResourceManager::ImageRes	110	Sexy::ResourceManager::BaseRes@0x0	SexyAppFramework/ResourceManager.h:54	图片资源条目
+Sexy::ResourceManager::SoundRes	80	Sexy::ResourceManager::BaseRes@0x0	SexyAppFramework/ResourceManager.h:76	声音资源条目
+Sexy::ResourceManagerException	28	std::exception@0x0	SexyAppFramework/ResourceManager.h:209	资源管理器的异常
+Sexy::SWHelper::SWDiffuse	10	-	SexyAppFramework/SWTri.h:37	软件光栅化的漫反射颜色
+Sexy::SWHelper::SWTextureInfo	1C	-	SexyAppFramework/SWTri.h:29	软件光栅化的贴图信息
+Sexy::SWHelper::SWVertex	20	-	SexyAppFramework/SWTri.h:23	软件光栅化的顶点（定点数）
+Sexy::SWHelper::XYZStruct	14	-	SexyAppFramework/SWTri.h:14	软件光栅化的输入顶点
+Sexy::ScrollListener	4	-	SexyAppFramework/ScrollListener.h:7	滚动事件的接收者（接口）
+Sexy::SexyApp	768	Sexy::SexyAppBase@0x0	SexyAppFramework/SexyApp.h:12	PopCap 游戏的应用程序类（注册、统计）
+Sexy::SexyAppBase	640	Sexy::ButtonListener@0x0,Sexy::DialogListener@0x4	SexyAppFramework/SexyAppBase.h:122	框架的应用程序基类
+Sexy::SexyAutoPerf	8	-	SexyAppFramework/PerfTimer.h:50	作用域内自动计时
+Sexy::SexyCache	38	-	SexyAppFramework/SexyCache.h:35	和 SexyCache 服务通信的贴图缓存
+Sexy::SexyCacheData	10	-	SexyAppFramework/SexyCache.h:18	SexyCache 的一块共享内存
+Sexy::SexyMatrix3	24	-	SexyAppFramework/SexyMatrix.h:11	3×3 矩阵
+Sexy::SexyVector2	8	-	SexyAppFramework/SexyVector.h:11	二维向量
+Sexy::SexyVector3	C	-	SexyAppFramework/SexyVector.h:51	三维向量
+Sexy::SharedImage	8	-	SexyAppFramework/SharedImage.h:13	共享贴图和引用计数
+Sexy::SharedImageRef	C	-	SexyAppFramework/SharedImage.h:24	对共享贴图的引用
+Sexy::Slider	B8	Sexy::Widget@0x0	SexyAppFramework/Slider.h:11	滑条控件
+Sexy::SliderListener	4	-	SexyAppFramework/SliderListener.h:7	滑条事件的接收者（接口）
+Sexy::SoundInstance	4	-	SexyAppFramework/SoundInstance.h:10	音效实例的基类
+Sexy::SoundManager	4	-	SexyAppFramework/SoundManager.h:15	音效管理器的基类
+Sexy::Span	C	-	SexyAppFramework/Image.h:12	水平线段（填充用）
+Sexy::SysFont	20	Sexy::Font@0x0	SexyAppFramework/SysFont.h:12	Windows 字体
+Sexy::TPoint<int>	8	-	SexyAppFramework/Point.h:9	整数点
+Sexy::TRect<int>	10	-	SexyAppFramework/Rect.h:12	整数矩形
+Sexy::Transform	44	-	SexyAppFramework/SexyMatrix.h:61	平移、旋转和缩放的组合
+Sexy::TriVertex	14	-	SexyAppFramework/TriVertex.h:9	带贴图坐标的顶点
+Sexy::Widget	88	Sexy::WidgetContainer@0x0	SexyAppFramework/Widget.h:18	控件的基类
+Sexy::WidgetContainer	54	-	SexyAppFramework/WidgetContainer.h:18	控件容器
+Sexy::WidgetManager	1FC	Sexy::WidgetContainer@0x0	SexyAppFramework/WidgetManager.h:42	控件管理器
+Sexy::WidgetSafeDeleteInfo	8	-	SexyAppFramework/SexyAppBase.h:35	等待安全删除的控件
+Sexy::WinInetHTTPTransfer	1A4	-	SexyAppFramework/WinInetHTTPTransfer.h:19	用 WinInet 的 HTTP 传输
+Sexy::XMLElement	A4	-	SexyAppFramework/XMLParser.h:28	XML 里的一个元素
+Sexy::XMLParser	7C	Sexy::EncodingParser@0x0	SexyAppFramework/XMLParser.h:57	XML 解析器
+SpecialGridPlacement	10	-	Lawn/ZenGarden.h:26	禅境花园特殊场地里一个盆位的坐标
+StoreScreen	230	Sexy::Dialog@0x0	Lawn/Widget/StoreScreen.h:18	戴夫的商店
+TitleScreen	C8	Sexy::Widget@0x0,Sexy::ButtonListener@0x88	Lawn/Widget/TitleScreen.h:24	载入界面
+TodAllocator	14	-	Sexy.TodLib/TodList.h:8	定长内存块的分配器
+TodEmitterDefinition	164	-	Sexy.TodLib/TodParticle.h:112	粒子发射器的定义
+TodFoley	4678	-	Sexy.TodLib/TodFoley.h:191	音效系统
+TodHesitationBracket	104	-	Sexy.TodLib/TodDebug.h:6	调试用：记录一段代码花了多久
+TodList<DefMap *>	10	-	Sexy.TodLib/TodList.h:180	双向链表
+TodList<ReanimCacheImageVariation>	10	-	Sexy.TodLib/TodList.h:180	双向链表
+TodList<enum ParticleEmitterID>	10	-	Sexy.TodLib/TodList.h:180	双向链表
+TodList<enum ParticleID>	10	-	Sexy.TodLib/TodList.h:180	双向链表
+TodList<unsigned int>	10	-	Sexy.TodLib/TodList.h:180	双向链表
+TodListNode<DefMap *>	C	-	Sexy.TodLib/TodList.h:172	链表的节点
+TodListNode<ReanimCacheImageVariation>	14	-	Sexy.TodLib/TodList.h:172	链表的节点
+TodListNode<enum ParticleEmitterID>	C	-	Sexy.TodLib/TodList.h:172	链表的节点
+TodListNode<enum ParticleID>	C	-	Sexy.TodLib/TodList.h:172	链表的节点
+TodListNode<unsigned int>	C	-	Sexy.TodLib/TodList.h:172	链表的节点
+TodParticle	9C	-	Sexy.TodLib/TodParticle.h:276	一个粒子
+TodParticleDefinition	8	-	Sexy.TodLib/TodParticle.h:175	一种粒子效果的定义
+TodParticleEmitter	AC	-	Sexy.TodLib/TodParticle.h:297	一个粒子发射器
+TodParticleHolder	7C	-	Sexy.TodLib/TodParticle.h:378	全部粒子系统的内存池
+TodParticleSystem	28	-	Sexy.TodLib/TodParticle.h:346	一个正在播放的粒子效果
+TodSmoothArray	10	-	Sexy.TodLib/TodCommon.h:40	平滑随机数组的一项（选行用）
+TodStringListFormat	20	-	Sexy.TodLib/TodStringFile.h:14	文字格式标记，例如 {SHORTCUT}
+TodTriVertex	14	-	Sexy.TodLib/EffectSystem.h:12	三角形的一个顶点
+TodTriangleGroup	3C0C	-	Sexy.TodLib/EffectSystem.h:22	攒成一批绘制的三角形
+TodWeightedArray	8	-	Sexy.TodLib/TodCommon.h:25	带权重的随机表的一项
+TodWeightedGridArray	C	-	Sexy.TodLib/TodCommon.h:32	带权重的随机格子表的一项
+ToolTipWidget	78	-	Lawn/ToolTipWidget.h:10	悬停提示
+Trail	E8	-	Sexy.TodLib/Trail.h:79	一条拖尾
+TrailDefinition	38	-	Sexy.TodLib/Trail.h:42	一种拖尾的定义
+TrailHolder	1C	-	Sexy.TodLib/Trail.h:104	全部拖尾的内存池
+TrailParams	8	-	Sexy.TodLib/Trail.h:30	一种拖尾的编号和文件名
+TrailPoint	8	-	Sexy.TodLib/Trail.h:68	拖尾上的一个点
+TypingCheck	38	-	Lawn/System/TypingCheck.h:7	检查玩家是否键入了某个词（秘籍）
+UserDialog	184	LawnDialog@0x0,Sexy::ListListener@0x16c,Sexy::EditListener@0x170	Lawn/Widget/UserDialog.h:13	选择用户的对话
+ZenGarden	C	-	Lawn/ZenGarden.h:35	禅境花园
+Zombie	158	GameObject@0x0	Lawn/Zombie.h:88	僵尸
+ZombieAllowedLevels	CC	-	Lawn/Challenge.h:245	一种僵尸在各关能否出现
+ZombieDefinition	1C	-	Lawn/Zombie.h:404	一种僵尸的定义
+ZombieDrawPosition	1C	-	Lawn/Zombie.h:73	绘制僵尸时的位置和各部分偏移
+ZombiePicker	110	-	Lawn/Board.h:86	出怪选择器：本波还剩的点数和各种僵尸已选数
+_RTL_CRITICAL_SECTION	18	-	-	Windows 的临界区结构
+_RTL_CRITICAL_SECTION_DEBUG	20	-	-	Windows 临界区的调试信息

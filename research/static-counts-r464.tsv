@@ -1,0 +1,6 @@
+stage	total	supported	disproved	open
+independent	18253	15662	0	2591
+typed	18253	15685	0	2568
+tables	18253	15791	0	2462
+bounded	18253	15876	0	2377
+conditional	18253	15877	0	2376

@@ -1,0 +1,27 @@
+diff --git a/SexyAppFramework/Ratio.h b/SexyAppFramework/Ratio.h
+index 8899ad4af22045f9912c8398f7f3e771bf42ed30..c1b49ea67baaa17275d87b0eea15c7be128827c3 100644
+--- a/SexyAppFramework/Ratio.h
++++ b/SexyAppFramework/Ratio.h
+@@ -11,6 +11,7 @@ namespace Sexy
+ 		bool operator==(const Ratio& theRatio) const;
+ 		bool operator!=(const Ratio& theRatio) const;
+ 		bool operator<(const Ratio& theRatio) const;
++		bool operator>(const Ratio& theRatio) const;
+ 		int operator*(int theInt) const;
+ 		int operator/(int theInt) const;
+ 		int mNumerator;
+@@ -33,6 +34,14 @@ namespace Sexy
+ 			|| (mNumerator < theRatio.mNumerator*mDenominator/theRatio.mDenominator);
+ 	}
+ 
++	// Not in the upstream: 1051 560E20 (52 bytes, the same bytes here; the beta's name is
++	//        ??ORatio@Sexy@@QBE_NABU01@@Z at 559A70): used by the max() in DDInterface::Init (561E95)
++	inline bool Ratio::operator>(const Ratio& theRatio) const
++	{
++		return (mNumerator*theRatio.mDenominator/mDenominator > theRatio.mNumerator)
++			|| (mNumerator > theRatio.mNumerator*mDenominator/theRatio.mDenominator);
++	}
++
+ 	inline int Ratio::operator*(int theInt) const
+ 	{
+ 		return theInt * mNumerator / mDenominator;

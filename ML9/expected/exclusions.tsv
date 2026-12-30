@@ -1,0 +1,8 @@
+file_offset	length	kind	field
+256	4	build	COFF header, TimeDateStamp
+336	3	signature	optional header, CheckSum, lower three bytes
+401	2	signature	optional header, certificate table, file position (the two nonzero bytes)
+404	2	signature	optional header, certificate table, size (the two nonzero bytes)
+2434580	4	build	debug directory, TimeDateStamp
+2619452	16	build	CodeView record, GUID
+3002368	5432	signature	certificate table at the end of the file

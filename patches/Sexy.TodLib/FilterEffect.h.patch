@@ -1,0 +1,18 @@
+diff --git a/Sexy.TodLib/FilterEffect.h b/Sexy.TodLib/FilterEffect.h
+index 76f1e07203d7b695344db6f57b6a4f331e64b657..132ade7bd2d137983a8e2e56d29b3a2f78895f3d 100644
+--- a/Sexy.TodLib/FilterEffect.h
++++ b/Sexy.TodLib/FilterEffect.h
+@@ -24,11 +24,11 @@ extern ImageFilterMap gFilterMap[FilterEffect::NUM_FILTER_EFFECTS];
+ 
+ void                FilterEffectInitForApp();
+ void                FilterEffectDisposeForApp();
+-void                FilterEffectDoLumSat(MemoryImage* theImage, float theLum, float theSat);
++void                FilterEffectDoLumSat(MemoryImage* theImage, float aLum, float aSat);
+ /*inline*/ void     FilterEffectDoWashedOut(MemoryImage* theImage);
+ /*inline*/ void     FilterEffectDoLessWashedOut(MemoryImage* theImage);
+ void                FilterEffectDoWhite(MemoryImage* theImage);
+-MemoryImage*        FilterEffectCreateImage(Image* theImage, FilterEffect theFilterEffect);
++Image*              FilterEffectCreateImage(Image* theImage, FilterEffect theFilterEffect);
+ Image*              FilterEffectGetImage(Image* theImage, FilterEffect theFilterEffect);
+ 
+ #endif

@@ -1,0 +1,8 @@
+diff --git a/Sexy.TodLib/Precompile.cpp b/Sexy.TodLib/Precompile.cpp
+new file mode 100644
+index 0000000000000000000000000000000000000000..9a1b1c8bab5af37c316951a423f8ab7015fcbb4c
+--- /dev/null
++++ b/Sexy.TodLib/Precompile.cpp
+@@ -0,0 +1,2 @@
++﻿#include "Precompile.h"
++// 这个文件只用来产生预编译头（测试版 0.9.9.1029 的 PDB 记的是 .\TodLib\Precompile.cpp，选项 -YcPrecompile.h）；别的游戏 .cpp 用 -YuPrecompile.h，只有 Res.cpp 不用。

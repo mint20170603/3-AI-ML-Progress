@@ -1,0 +1,38 @@
+baseline	check	figure	value
+r464	annotated functions	functions	1875
+r464	annotated functions	identical	1874
+r464	annotated functions	unconfirmed reference	0
+r464	annotated functions	other reference	0
+r464	annotated functions	different	0
+r464	annotated functions	inlined in both	1
+r464	annotated functions	missing	0
+r464	all functions	functions	11496
+r464	all functions	identical	7196
+r464	all functions	different	0
+r464	all functions	not paired here	4300
+r464	literals used by paired functions	strings	4562
+r464	literals used by paired functions	constants	3337
+r464	literals used by paired functions	tables	104
+r464	literals used by paired functions	different	0
+r464	literals used by paired functions	stopped at another instruction	0
+r464	literals used by paired functions	incomplete	0
+r464	static initializers	functions	85
+r464	static initializers	identical	47
+r464	static initializers	unconfirmed reference	38
+r464	static initializers	different or unpaired	0
+r464	initialized data	words	8580
+r464	initialized data	pointers to text	541
+r464	initialized data	plain values	7186
+r464	initialized data	other pointers, not compared	853
+r464	initialized data	unaligned pointers to code	0
+r464	initialized data	different	0
+r464	exception tables of paired functions	pairs with tables	884
+r464	exception tables of paired functions	equal	884
+r464	exception tables of paired functions	different	0
+r464	exception tables of paired functions	unwind functions	3888
+r464	exception tables of paired functions	catch handlers	98
+r464	exception tables of the whole image	records	1089
+r464	exception tables of the whole image	states	4481
+r464	exception tables of the whole image	try blocks	109
+r464	exception tables of the whole image	bytes	78976
+r464	exception tables of the whole image	totals that differ	0
